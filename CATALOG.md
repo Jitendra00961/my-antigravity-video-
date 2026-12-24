@@ -1,6 +1,6 @@
 # AI Creation Studio — Skill Catalog
 
-Total curated skills in `.agents/skills/`: **241**
+Total curated skills in `.agents/skills/`: **242**
 
 See [`STUDIO_GUIDE.md`](STUDIO_GUIDE.md) for slash-command cheat sheets and workflows.
 
@@ -102,11 +102,12 @@ See [`STUDIO_GUIDE.md`](STUDIO_GUIDE.md) for slash-command cheat sheets and work
 | [`writing-plans`](.agents/skills/writing-plans/SKILL.md) | `obra/superpowers` | Use when you have a spec or requirements for a multi-step task, before touching code |
 | [`writing-skills`](.agents/skills/writing-skills/SKILL.md) | `obra/superpowers` | Use when creating new skills, editing existing skills, or verifying skills work before deployment |
 
-## 2. Motion Graphics & Code-to-Video (20)
+## 2. Motion Graphics & Code-to-Video (21)
 
 | Skill | Source Repo | Description |
 | :--- | :--- | :--- |
 | [`generative-media-director`](.agents/skills/generative-media-director/SKILL.md) | `frankxai/awesome-motion-design-agent-skills` | Use when planning, prompting, generating, editing, routing, finishing, or QAing AI-created images, GIFs, videos, style frames, image-to-video clips... |
+| [`lemo-opuscar`](.agents/skills/lemo-opuscar/SKILL.md) | `lemomo-ai/lemo-opuscar` | Direct and produce short films made entirely in code across 99 film styles (Impasto Oil, Watercolor, Ukiyo-e, Satellite Briefing, Exploded Teardown, etc.). |
 | [`motion-director`](.agents/skills/motion-director/SKILL.md) | `frankxai/awesome-motion-design-agent-skills` | Use when designing motion concepts, animation systems, choreography, timing, easing, reduced-motion behavior, or deciding which motion stack to use... |
 | [`remotion-best-practices`](.agents/skills/remotion-best-practices/SKILL.md) | `remotion-dev/skills` | Router for all Remotion skills |
 | [`remotion-captions`](.agents/skills/remotion-captions/SKILL.md) | `remotion-dev/skills` | Add and style captions |

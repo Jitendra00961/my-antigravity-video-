@@ -283,7 +283,7 @@
     "name": "diagnosing-superpowers",
     "category": "1. Core Superpowers & Engineering",
     "source": "obra/superpowers",
-    "desc": "Use when a superpowers session went wrong and your human partner wants to know why \u2014 repeated work, ignored plans, stumbles, poor results, a skill ...",
+    "desc": "Use when a superpowers session went wrong and your human partner wants to know why — repeated work, ignored plans, stumbles, poor results, a skill ...",
     "path": ".agents/skills/diagnosing-superpowers/SKILL.md"
   },
   {
@@ -360,14 +360,14 @@
     "name": "dramaclaw",
     "category": "3. Anime Series & Free Video Pipeline",
     "source": "dramaclaw/dramaclaw",
-    "desc": "Use for explicit DramaClaw/\u867e\u5bfc production work: ingesting a screenplay; checking or resuming a bound pipeline; generating or displaying portraits, i...",
+    "desc": "Use for explicit DramaClaw/虾导 production work: ingesting a screenplay; checking or resuming a bound pipeline; generating or displaying portraits, i...",
     "path": ".agents/skills/dramaclaw/SKILL.md"
   },
   {
     "name": "dramaclaw-hermes-workflows",
     "category": "3. Anime Series & Free Video Pipeline",
     "source": "dramaclaw/dramaclaw",
-    "desc": "Use in Freezone/\u867e\u753b chat when the user selects a Skill or asks to create, plan, analyze, or expand a dynamic canvas workflow for short drama, ads, e...",
+    "desc": "Use in Freezone/虾画 chat when the user selects a Skill or asks to create, plan, analyze, or expand a dynamic canvas workflow for short drama, ads, e...",
     "path": ".agents/skills/dramaclaw-hermes-workflows/SKILL.md"
   },
   {
@@ -395,7 +395,7 @@
     "name": "executing-plans",
     "category": "1. Core Superpowers & Engineering",
     "source": "obra/superpowers",
-    "desc": "Use when executing an implementation plan in the current session as the implementer yourself \u2014 your human partner chose inline execution, or no sub...",
+    "desc": "Use when executing an implementation plan in the current session as the implementer yourself — your human partner chose inline execution, or no sub...",
     "path": ".agents/skills/executing-plans/SKILL.md"
   },
   {
@@ -430,7 +430,7 @@
     "name": "freezone",
     "category": "3. Anime Series & Free Video Pipeline",
     "source": "dramaclaw/dramaclaw",
-    "desc": "Use when the active chat surface is \u867e\u753b/Freezone/canvas, or when the user asks about canvas nodes, visual boards, selections, graph edits, canvas ac...",
+    "desc": "Use when the active chat surface is 虾画/Freezone/canvas, or when the user asks about canvas nodes, visual boards, selections, graph edits, canvas ac...",
     "path": ".agents/skills/freezone/SKILL.md"
   },
   {
@@ -668,7 +668,7 @@
     "name": "idea-to-action",
     "category": "4. Web, Mobile & Game Development",
     "source": "krishnakanthb13/antigravity_global_skills",
-    "desc": "Transforms abstract ideas into execution-ready systems. Follows the Brainstorm \u2192 Filter \u2192 Execute pipeline with a \"Reality-First\" founder mindset.",
+    "desc": "Transforms abstract ideas into execution-ready systems. Follows the Brainstorm → Filter → Execute pipeline with a \"Reality-First\" founder mindset.",
     "path": ".agents/skills/idea-to-action/SKILL.md"
   },
   {
@@ -696,7 +696,7 @@
     "name": "interactive-story",
     "category": "3. Anime Series & Free Video Pipeline",
     "source": "dramaclaw/dramaclaw",
-    "desc": "\u5728 DramaClaw \u4e2d\u7b56\u5212\u3001\u521b\u5efa\u3001\u68c0\u67e5\u6216\u7f16\u8f91\u4e92\u52a8\u5f71\u6e38\u3001\u4e92\u52a8\u77ed\u5267\u548c\u4e92\u52a8\u5e7f\u544a\uff0c\u5e76\u5f15\u5bfc\u9636\u6bb5\u8fdb\u5ea6\u4e0e\u4e0b\u4e00\u6b65\uff08interactive film\u3001FMV\u3001branching narrative\u3001\u5267\u60c5\u753b\u5e03\u3001\u5206\u652f\u5267\u60c5\u3001\u591a\u7ed3\u5c40\u3001\u5360\u4f4d\u7d20\u6750\u8bd5\u73a9\u3001\u4e92\u52a8\u5267\u7247\u6bb5\u5236\u4f5c\u51c6\u5907\u3001\u4ea4\u4e92\u5f0f\u89c6\u9891\u5e7f\u544a\u3001interactive ad\u3001i...",
+    "desc": "在 DramaClaw 中策划、创建、检查或编辑互动影游、互动短剧和互动广告，并引导阶段进度与下一步（interactive film、FMV、branching narrative、剧情画布、分支剧情、多结局、占位素材试玩、互动剧片段制作准备、交互式视频广告、interactive ad、i...",
     "path": ".agents/skills/interactive-story/SKILL.md"
   },
   {
@@ -766,7 +766,7 @@
     "name": "love2d-core",
     "category": "4. Web, Mobile & Game Development",
     "source": "gamedev-skills/awesome-gamedev-agent-skills",
-    "desc": "Builds and debugs L\u00d6VE (Love2D) 11.x games in Lua: main.lua callbacks, conf.lua, fixed steps, crisp pixel-art scaling, love.filesystem saves and a ...",
+    "desc": "Builds and debugs LÖVE (Love2D) 11.x games in Lua: main.lua callbacks, conf.lua, fixed steps, crisp pixel-art scaling, love.filesystem saves and a ...",
     "path": ".agents/skills/love2d-core/SKILL.md"
   },
   {
@@ -1214,91 +1214,91 @@
     "name": "short-drama",
     "category": "3. Anime Series & Free Video Pipeline",
     "source": "zenstory-ai/drama-skills",
-    "desc": "\u521b\u5efa\u6216\u7ee7\u7eed\u77ed\u5267\u3001\u6f2b\u5267\u9879\u76ee\uff0c\u5904\u7406\u5168\u5c40\u914d\u7f6e\u3001\u5236\u4f5c\u5f62\u6001\u9009\u578b\u3001\u89c6\u89c9\u5b9a\u8c03\uff08Lookdev\uff09\u7edf\u7b79\u3001\u8de8\u73af\u8282\u8def\u7531\u3001\u672c\u5730\u521b\u4f5c\u53f0\uff08Dashboard\uff09\u4e0e\u4ea4\u4ed8\u6253\u5305\u3002\u7528\u4e8e\u7acb\u9879\u3001\u6539\u914d\u7f6e\u3001\u770b\u8fdb\u5ea6\u3001\u542f\u52a8\u521b\u4f5c\u53f0\u6216\u5bfc\u51fa\u6253\u5305\uff1b\u5355\u4e00\u73af\u8282\u7684\u5199\u4f5c\u3001\u8bbe\u5b9a\u3001\u63d0\u793a\u8bcd\u3001\u5206\u955c\u3001\u526a\u8f91\u4e0e\u5ba1\u67e5\u4ea4\u7531\u5bf9\u5e94\u5b50\u6280\u80fd\u3002",
+    "desc": "创建或继续短剧、漫剧项目，处理全局配置、制作形态选型、视觉定调（Lookdev）统筹、跨环节路由、本地创作台（Dashboard）与交付打包。用于立项、改配置、看进度、启动创作台或导出打包；单一环节的写作、设定、提示词、分镜、剪辑与审查交由对应子技能。",
     "path": ".agents/skills/short-drama/SKILL.md"
   },
   {
     "name": "short-drama-assets",
     "category": "3. Anime Series & Free Video Pipeline",
     "source": "zenstory-ai/drama-skills",
-    "desc": "\u4ece\u77ed\u5267\u5267\u672c\u62c6\u89e3\u5e76\u7ef4\u62a4\u4eba\u7269\u3001\u9020\u578b\u3001\u573a\u666f\u3001\u9053\u5177\u3001\u89d2\u8272\u58f0\u7ebf\u8bbe\u5b9a\u53ca\u8de8\u573a\u8fde\u620f\u9501\uff0c\u5199\u5165\u300a\u89c6\u89c9\u8bbe\u5b9a.md\u300b\u3002\u7528\u4e8e\u201c\u62c6\u89d2\u8272/\u573a\u666f/\u9053\u5177\u201d\u201c\u505a\u89c6\u89c9\u8bbe\u5b9a\u201d\u201c\u5224\u65ad\u6cbf\u7528\u6216\u65b0\u9020\u578b\u201d\u201c\u66f4\u65b0\u9020\u578b\u72b6\u6001\u4e0e\u58f0\u7ebf\u201d\uff1b\u4e0d\u5199\u56fe\u7247\u6216\u89c6\u9891\u63d0\u793a\u8bcd\uff0c\u4e0d\u8d1f\u8d23\u8de8\u6587\u6863\u5ba1\u67e5\u6216\u5a92\u4f53\u751f\u6210\u3002",
+    "desc": "从短剧剧本拆解并维护人物、造型、场景、道具、角色声线设定及跨场连戏锁，写入《视觉设定.md》。用于“拆角色/场景/道具”“做视觉设定”“判断沿用或新造型”“更新造型状态与声线”；不写图片或视频提示词，不负责跨文档审查或媒体生成。",
     "path": ".agents/skills/short-drama-assets/SKILL.md"
   },
   {
     "name": "short-drama-breakdown",
     "category": "3. Anime Series & Free Video Pipeline",
     "source": "zenstory-ai/drama-skills",
-    "desc": "\u62c6\u89e3\u5bf9\u6807\u77ed\u5267\u6216\u6f2b\u5267\u6210\u7247\uff0c\u6d4b\u91cf\u96c6\u957f\u3001\u955c\u957f\u3001\u5bf9\u767d\u5bc6\u5ea6\u4e0e\u7559\u94a9\u8282\u594f\uff0c\u63d0\u70bc\u53ef\u501f\u9274\u624b\u6cd5\u5e76\u4e0e\u672c\u9879\u76ee\u540c\u5c3a\u6bd4\u5bf9\uff1b\u4e5f\u652f\u6301\u5c06\u6210\u7247\u53cd\u63a8\u4e3a\u6807\u51c6\u5267\u672c\u4e0e\u5236\u4f5c\u6587\u6863\u3002\u7528\u6237\u63d0\u4f9b\u89c6\u9891/\u5b57\u5e55\u8bf4\u201c\u62c6\u89e3/\u5bf9\u6807\u8fd9\u90e8\u5267\u201d\u201c\u628a\u89c6\u9891\u53cd\u63a8\u6210\u5267\u672c\u201d\u65f6\u4f7f\u7528\uff1b\u4e0d\u76f4\u63a5\u4fee\u6539\u539f\u521b\u9879\u76ee\u6587\u6863\u3002",
+    "desc": "拆解对标短剧或漫剧成片，测量集长、镜长、对白密度与留钩节奏，提炼可借鉴手法并与本项目同尺比对；也支持将成片反推为标准剧本与制作文档。用户提供视频/字幕说“拆解/对标这部剧”“把视频反推成剧本”时使用；不直接修改原创项目文档。",
     "path": ".agents/skills/short-drama-breakdown/SKILL.md"
   },
   {
     "name": "short-drama-develop",
     "category": "3. Anime Series & Free Video Pipeline",
     "source": "zenstory-ai/drama-skills",
-    "desc": "\u5c06\u77ed\u5267/\u6f2b\u5267\u70b9\u5b50\u3001\u6897\u6982\u3001\u5df2\u62c6\u89e3\u7684\u539f\u8457\u6750\u6599\u6216\u591a\u96c6\u5b8c\u6574\u5267\u672c\u6574\u7406\u4e3a\u6539\u7f16\u65b9\u6848\u3001\u7acb\u9879\u7b80\u62a5\u3001\u5bfc\u6f14\u9610\u8ff0\u3001\u6838\u5fc3\u51b2\u7a81\u8bbe\u5b9a\u4e0e\u5206\u96c6\u5927\u7eb2\u3002\u7528\u6237\u8bf4\u201c\u5f00\u53d1\u77ed\u5267\u201d\u201c\u505a\u6545\u4e8b\u8bbe\u5b9a/\u5206\u96c6\u89c4\u5212\u201d\u201c\u5199\u5bfc\u6f14\u9610\u8ff0\u201d\u201c\u4ece\u591a\u96c6\u5267\u672c\u8865\u5206\u96c6\u5927\u7eb2\u201d\u65f6\u4f7f\u7528\uff1b\u4e0d\u542b\u957f\u7bc7\u62c6\u4e66\u3001\u9879\u76ee\u914d\u7f6e\u6216\u5355\u96c6\u5199\u4f5c\u3002",
+    "desc": "将短剧/漫剧点子、梗概、已拆解的原著材料或多集完整剧本整理为改编方案、立项简报、导演阐述、核心冲突设定与分集大纲。用户说“开发短剧”“做故事设定/分集规划”“写导演阐述”“从多集剧本补分集大纲”时使用；不含长篇拆书、项目配置或单集写作。",
     "path": ".agents/skills/short-drama-develop/SKILL.md"
   },
   {
     "name": "short-drama-edit",
     "category": "3. Anime Series & Free Video Pipeline",
     "source": "zenstory-ai/drama-skills",
-    "desc": "\u5c06\u5df2\u751f\u6210\u7684\u77ed\u5267\u955c\u5934\u4e0e\u914d\u97f3\u526a\u6210\u6210\u7247\uff0c\u7f16\u5199\u526a\u8f91\u5355\u5e76\u5b8c\u6210\u6e32\u67d3\u9a8c\u6536\u3002\u7528\u4e8e\u201c\u526a\u6210\u6210\u7247/\u5957\u526a\u201d\u201c\u52a0\u5b57\u5e55/\u753b\u9762\u6587\u5b57\u201d\u201c\u7edf\u4e00\u54cd\u5ea6\u201d\u201c\u8c03\u6574\u6210\u7247\u526a\u8f91\u8282\u594f\u3001\u914d\u4e50/\u5b57\u5e55\u6df7\u97f3\u4e0e\u6e32\u67d3\u5bfc\u51fa\u201d\u6216\u5bfc\u51fa\u7cbe\u4fee\u7d20\u6750\uff1b\u9700\u8865\u7d20\u6750\u6216\u6539\u6545\u4e8b\u65f6\u8f6c\u56de\u4e0a\u6e38\u9636\u6bb5\u3002",
+    "desc": "将已生成的短剧镜头与配音剪成成片，编写剪辑单并完成渲染验收。用于“剪成成片/套剪”“加字幕/画面文字”“统一响度”“调整成片剪辑节奏、配乐/字幕混音与渲染导出”或导出精修素材；需补素材或改故事时转回上游阶段。",
     "path": ".agents/skills/short-drama-edit/SKILL.md"
   },
   {
     "name": "short-drama-image-prompts",
     "category": "3. Anime Series & Free Video Pipeline",
     "source": "zenstory-ai/drama-skills",
-    "desc": "\u4e3a\u89d2\u8272/\u573a\u666f/\u9053\u5177\u8bbe\u5b9a\u56fe\u3001\u89c6\u89c9\u5b9a\u8c03\u6d4b\u8bd5\u56fe\u3001\u72b6\u6001\u53d8\u5316\u56fe\u3001\u5c40\u90e8\u6539\u56fe\u53ca\u9700\u5355\u51fa\u7684\u9996\u5c3e\u5e27\u9759\u56fe\u7f16\u5199\u53ef\u76f4\u63a5\u590d\u5236\u7684\u9759\u6001\u56fe\u7247\u63d0\u793a\u8bcd\uff0c\u5199\u5165\u300a\u56fe\u7247\u63d0\u793a\u8bcd.md\u300b\u3002\u4e0d\u8d1f\u8d23\u9879\u76ee\u7ea7\u5236\u4f5c\u5f62\u6001\u9009\u578b\u6216 Lookdev \u7edf\u7b79\u3001\u4e0d\u62c6\u89c6\u89c9\u8bbe\u5b9a\uff0c\u4e5f\u4e0d\u76f4\u63a5\u8c03\u7528\u5916\u90e8\u6a21\u578b\u51fa\u56fe\u3002",
+    "desc": "为角色/场景/道具设定图、视觉定调测试图、状态变化图、局部改图及需单出的首尾帧静图编写可直接复制的静态图片提示词，写入《图片提示词.md》。不负责项目级制作形态选型或 Lookdev 统筹、不拆视觉设定，也不直接调用外部模型出图。",
     "path": ".agents/skills/short-drama-image-prompts/SKILL.md"
   },
   {
     "name": "short-drama-knowhow",
     "category": "3. Anime Series & Free Video Pipeline",
     "source": "zenstory-ai/drama-skills",
-    "desc": "\u3010\u4ec5\u9650\u4ed3\u5e93\u7ef4\u62a4\u8005\u663e\u5f0f\u8c03\u7528\uff0c\u52ff\u81ea\u52a8\u89e6\u53d1\u3011\u5728\u7ef4\u62a4\u8005\u6388\u6743\u7684\u53ea\u8bfb\u9694\u79bb\u4f1a\u8bdd\u4e2d\u7814\u8bfb\u77ed\u5267\u9879\u76ee\u6750\u6599\u4e0e\u6210\u7247\uff0c\u63d0\u70bc\u8131\u654f\u521b\u4f5c\u6307\u5357\u3001\u6309\u7ea7\u9a8c\u8bc1\u89c4\u5219\u6216\u964d\u7ea7\u5e9f\u6b62\u65e7\u89c4\u5219\u3002\u7edd\u4e0d\u7528\u4e8e\u65e5\u5e38\u77ed\u5267\u521b\u4f5c\u3001\u672a\u6388\u6743\u53d6\u6570\u6216\u5a92\u4f53\u751f\u6210\u3002",
+    "desc": "【仅限仓库维护者显式调用，勿自动触发】在维护者授权的只读隔离会话中研读短剧项目材料与成片，提炼脱敏创作指南、按级验证规则或降级废止旧规则。绝不用于日常短剧创作、未授权取数或媒体生成。",
     "path": ".agents/skills/short-drama-knowhow/SKILL.md"
   },
   {
     "name": "short-drama-novel-analyze",
     "category": "3. Anime Series & Free Video Pipeline",
     "source": "zenstory-ai/drama-skills",
-    "desc": "\u62c6\u89e3\u957f\u7bc7\u5c0f\u8bf4\u3001\u8fde\u8f7d\u7f51\u6587\u6216\u591a\u7ae0\u539f\u8457\uff0c\u5b8c\u6210\u7ae0\u8282\u7d22\u5f15\u3001\u6539\u7f16\u4ef7\u503c\u8bc4\u4f30\u3001\u60c5\u8282\u63d0\u53d6\u3001\u723d\u70b9\u4e0e\u4eba\u7269\u6f14\u8fdb\u68b3\u7406\u53ca\u5206\u96c6\u5019\u9009\uff0c\u79fb\u4ea4 short-drama-develop \u5b9a\u6539\u7f16\u65b9\u6848\u3002\u7528\u6237\u8bf4\u201c\u5bfc\u5165/\u62c6\u8fd9\u672c\u5c0f\u8bf4\u201d\u201c\u5206\u6790\u539f\u8457\u201d\u201c\u5148\u62c6\u524dN\u7ae0\u201d\u6216\u7ed9\u5c0f\u8bf4\u6587\u4ef6\u65f6\u4f7f\u7528\uff1b\u4e0d\u5199\u7acb\u9879\u7b80\u62a5\u6216\u5267\u672c\u3002",
+    "desc": "拆解长篇小说、连载网文或多章原著，完成章节索引、改编价值评估、情节提取、爽点与人物演进梳理及分集候选，移交 short-drama-develop 定改编方案。用户说“导入/拆这本小说”“分析原著”“先拆前N章”或给小说文件时使用；不写立项简报或剧本。",
     "path": ".agents/skills/short-drama-novel-analyze/SKILL.md"
   },
   {
     "name": "short-drama-produce",
     "category": "3. Anime Series & Free Video Pipeline",
     "source": "zenstory-ai/drama-skills",
-    "desc": "\u5728\u521b\u4f5c\u8005\u660e\u786e\u786e\u8ba4\u540e\uff0c\u5355\u6761\u6216\u6309\u6279\u8c03\u7528\u5df2\u914d\u7f6e\u63a5\u53e3\u6267\u884c\u56fe\u7247\u3001\u89c6\u9891\u3001\u914d\u97f3\u6216\u914d\u4e50\u751f\u6210\u5e76\u4fdd\u5b58\u4ea7\u7269\u4e0e\u8fd0\u884c\u8bb0\u5f55\u3002\u7528\u4e8e\u201c\u751f\u6210\u56fe/\u89c6\u9891/\u914d\u97f3/\u97f3\u4e50\u201d\u201c\u5f00\u59cb\u8dd1\u56fe/\u8dd1\u89c6\u9891\u201d\u201c\u628a\u5b9a\u7a3f\u63d0\u793a\u8bcd\u9001\u53bb\u751f\u6210\u201d\uff1b\u4e0d\u5199\u63d0\u793a\u8bcd\u3001\u4e0d\u6539\u53f0\u8bcd\uff0c\u4e0d\u628a\u9884\u89c8\u6216\u5b9a\u7a3f\u5f53\u6263\u8d39\u786e\u8ba4\u3002",
+    "desc": "在创作者明确确认后，单条或按批调用已配置接口执行图片、视频、配音或配乐生成并保存产物与运行记录。用于“生成图/视频/配音/音乐”“开始跑图/跑视频”“把定稿提示词送去生成”；不写提示词、不改台词，不把预览或定稿当扣费确认。",
     "path": ".agents/skills/short-drama-produce/SKILL.md"
   },
   {
     "name": "short-drama-review",
     "category": "3. Anime Series & Free Video Pipeline",
     "source": "zenstory-ai/drama-skills",
-    "desc": "\u72ec\u7acb\u5ba1\u67e5\u77ed\u5267\u539f\u8457\u62c6\u89e3\u3001\u5bf9\u6807\u62c6\u89e3\u3001\u5927\u7eb2\u3001\u5267\u672c\u3001\u89c6\u89c9\u8bbe\u5b9a\u3001\u63d0\u793a\u8bcd\u3001\u5206\u955c\u3001\u526a\u8f91\u5355\u53ca\u5df2\u751f\u6210\u7d20\u6750\u4e0e\u6210\u7247\uff0c\u8d1f\u8d23\u8de8\u573a/\u8de8\u955c\u8fde\u620f\u6838\u67e5\uff08\u8f74\u7ebf\u3001\u7ad9\u4f4d\u3001\u89c6\u7ebf\u3001\u6301\u7269\u3001\u72b6\u6001\u4e0e\u63a5\u7f1d\uff09\u53ca\u51fa\u7247\u95ee\u9898\u5f52\u56e0\u3002\u53ea\u8f93\u51fa\u5ba1\u67e5\u95ee\u9898\u5355\u3001\u7ed3\u8bba\u4e0e\u8fd4\u4fee\u8981\u6c42\uff0c\u4e0d\u76f4\u63a5\u6539\u539f\u7a3f\u6216\u8c03\u7528\u751f\u6210\u3002",
+    "desc": "独立审查短剧原著拆解、对标拆解、大纲、剧本、视觉设定、提示词、分镜、剪辑单及已生成素材与成片，负责跨场/跨镜连戏核查（轴线、站位、视线、持物、状态与接缝）及出片问题归因。只输出审查问题单、结论与返修要求，不直接改原稿或调用生成。",
     "path": ".agents/skills/short-drama-review/SKILL.md"
   },
   {
     "name": "short-drama-storyboard",
     "category": "3. Anime Series & Free Video Pipeline",
     "source": "zenstory-ai/drama-skills",
-    "desc": "\u628a\u77ed\u5267\u5267\u672c\u548c\u89c6\u89c9\u8bbe\u5b9a\u62c6\u6210\u5207\u955c\u6709\u636e\u3001\u8c03\u5ea6\u6e05\u6670\u5e76\u5e26\u9996\u5c3e\u5e27\u63d0\u793a\u8bcd\u7684\u5206\u955c\uff0c\u6216\u5feb\u901f\u8349\u62df\u5355\u573a\u955c\u5934\u4e0e\u9996\u5e27\u63d0\u793a\u8bcd\u3002\u7528\u4e8e\u62c6\u5206\u955c\u3001\u8bbe\u8ba1\u955c\u5934\u8868\u3001\u91cd\u5934\u620f\u573a\u9762\u8c03\u5ea6\u3001\u6bd4\u9009\u5206\u955c\u62cd\u6cd5\u3001\u7f16\u5199\u9996\u5e27\u6216\u5c3e\u5e27\u63d0\u793a\u8bcd\uff1b\u4e0d\u751f\u6210\u5a92\u4f53\uff0c\u4e0d\u505a\u72ec\u7acb\u8fde\u620f\u5ba1\u67e5\u3002",
+    "desc": "把短剧剧本和视觉设定拆成切镜有据、调度清晰并带首尾帧提示词的分镜，或快速草拟单场镜头与首帧提示词。用于拆分镜、设计镜头表、重头戏场面调度、比选分镜拍法、编写首帧或尾帧提示词；不生成媒体，不做独立连戏审查。",
     "path": ".agents/skills/short-drama-storyboard/SKILL.md"
   },
   {
     "name": "short-drama-video-prompts",
     "category": "3. Anime Series & Free Video Pipeline",
     "source": "zenstory-ai/drama-skills",
-    "desc": "\u628a\u77ed\u5267\u5206\u955c\u548c\u9996\u5e27\u5199\u6210\u53ef\u76f4\u63a5\u590d\u5236\u7684\u89c6\u9891\u63d0\u793a\u8bcd\uff0c\u4e5f\u53ef\u72ec\u7acb\u8d77\u8349\u89c6\u9891\u52a8\u4f5c\u6216\u6210\u7247\u914d\u4e50/\u4e3b\u9898\u66f2\u63d0\u793a\u8bcd\u3002\u7528\u4e8e\u6587\u751f/\u56fe\u751f\u89c6\u9891\u52a8\u4f5c\u3001\u4eba\u7269\u8868\u6f14\u3001\u8fd0\u955c\u3001\u53e3\u578b\u3001\u73af\u5883\u52a8\u6001\u3001\u955c\u5934\u65f6\u957f\u4e0e\u914d\u4e50\u63d0\u793a\u8bcd\u7f16\u5199\uff1b\u4e0d\u8c03\u751f\u6210\u63a5\u53e3\u3001\u4e0d\u5199\u6b4c\u8bcd\u3001\u4e0d\u6539\u5206\u955c\u8d77\u6b62\u72b6\u6001\u3002",
+    "desc": "把短剧分镜和首帧写成可直接复制的视频提示词，也可独立起草视频动作或成片配乐/主题曲提示词。用于文生/图生视频动作、人物表演、运镜、口型、环境动态、镜头时长与配乐提示词编写；不调生成接口、不写歌词、不改分镜起止状态。",
     "path": ".agents/skills/short-drama-video-prompts/SKILL.md"
   },
   {
     "name": "short-drama-write",
     "category": "3. Anime Series & Free Video Pipeline",
     "source": "zenstory-ai/drama-skills",
-    "desc": "\u7f16\u5199\u3001\u4fee\u8ba2\u6216\u683c\u5f0f\u5316\u53ef\u62cd\u6444\u7684\u77ed\u5267\u4e0e\u6f2b\u5267\u5355\u96c6 Markdown \u5267\u672c\uff08\u4fdd\u7559\u4f5c\u8005\u539f\u6587\u4e0e\u53e3\u543b\uff09\u3002\u7528\u6237\u8bf4\u201c\u5199/\u6539\u4e00\u96c6\u5267\u672c\u201d\u201c\u628a\u5927\u7eb2\u5199\u6210\u5267\u672c\u201d\u201c\u4f18\u5316\u573a\u666f\u5bf9\u767d\u201d\u201c\u53bb AI \u5473\u6da6\u8272\u201d\u201c\u7eed\u5199\u4e0b\u4e00\u96c6\u201d\u6216\u6574\u7406\u73b0\u6210\u5267\u672c\u683c\u5f0f\u65f6\u4f7f\u7528\uff1b\u4e0d\u8d1f\u8d23\u5927\u7eb2\u3001\u89c6\u89c9\u8bbe\u5b9a\u3001\u5206\u955c\u3001\u63d0\u793a\u8bcd\u6216\u7ec8\u5ba1\u3002",
+    "desc": "编写、修订或格式化可拍摄的短剧与漫剧单集 Markdown 剧本（保留作者原文与口吻）。用户说“写/改一集剧本”“把大纲写成剧本”“优化场景对白”“去 AI 味润色”“续写下一集”或整理现成剧本格式时使用；不负责大纲、视觉设定、分镜、提示词或终审。",
     "path": ".agents/skills/short-drama-write/SKILL.md"
   },
   {
@@ -1459,7 +1459,7 @@
     "name": "trpc-fullstack",
     "category": "1. Core Superpowers & Engineering",
     "source": "sickn33/agentic-awesome-skills",
-    "desc": "Build end-to-end type-safe APIs with tRPC \u2014 routers, procedures, middleware, subscriptions, and Next.js/React integration patterns.",
+    "desc": "Build end-to-end type-safe APIs with tRPC — routers, procedures, middleware, subscriptions, and Next.js/React integration patterns.",
     "path": ".agents/skills/trpc-fullstack/SKILL.md"
   },
   {
@@ -1685,5 +1685,12 @@
     "source": "obra/superpowers",
     "desc": "Use when creating new skills, editing existing skills, or verifying skills work before deployment",
     "path": ".agents/skills/writing-skills/SKILL.md"
+  },
+  {
+    "name": "lemo-opuscar",
+    "category": "2. Motion Graphics & Code-to-Video",
+    "source": "lemomo-ai/lemo-opuscar",
+    "desc": "Direct and produce short films made entirely in code across 99 film styles (Impasto Oil, Watercolor, Ukiyo-e, Satellite Briefing, Exploded Teardown, etc.).",
+    "path": ".agents/skills/lemo-opuscar/SKILL.md"
   }
 ]
