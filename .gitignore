@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Remotion & Media Outputs (rendered in cloud Actions artifacts)
+out/
+dist/
+build/
+.remotion/
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.wav
+
+# Secrets & Environment
+.env
+.env.*
+!.env.example
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.log

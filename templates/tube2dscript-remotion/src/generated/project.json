@@ -1,0 +1,2467 @@
+{
+  "script": {
+    "title": "Vasuki the Serpent King",
+    "voice": "indicf5_aarav",
+    "speed": 0.94,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "tailPaddingSeconds": 1.2,
+    "sentencePauseSeconds": 0.25,
+    "master": {
+      "enabled": true,
+      "highpassHz": 75.0,
+      "presence": 0.05,
+      "compress": true,
+      "thresholdDbfs": -20.0,
+      "ratio": 1.8,
+      "targetLoudnessDbfs": -18.0,
+      "peakCeilingDbfs": -1.5,
+      "deglitch": true
+    },
+    "captions": {
+      "enabled": true,
+      "wordsPerCue": 5,
+      "bottom": 0.28,
+      "fontSize": 55,
+      "uppercase": false,
+      "highlight": true,
+      "position": "bottom",
+      "outline": 0,
+      "panel": true,
+      "maxWidth": 0.88,
+      "rise": 14,
+      "hinglish": true
+    },
+    "music": null,
+    "theme": {
+      "key": "emerald_forest",
+      "name": "Emerald Forest",
+      "accent": "#10b981",
+      "text": "#ecfdf5",
+      "muted": "#a7f3d0",
+      "panel": "rgba(6, 44, 30, 0.75)",
+      "headlineFont": "Georgia, 'Times New Roman', serif",
+      "bodyFont": "'Segoe UI', system-ui, -apple-system, sans-serif",
+      "bg_color": "#02120b"
+    },
+    "characters": {},
+    "topic": "Vasuki the Serpent King",
+    "language": "hi",
+    "genre": "documentary",
+    "visualStyle": null,
+    "format": "reel",
+    "aspectRatio": "9:16",
+    "secondaryVoice": null,
+    "ambience": null,
+    "scenes": [
+      {
+        "id": "scene-001",
+        "beat": "establish",
+        "headline": "",
+        "subtext": "",
+        "bullets": [],
+        "headlinePosition": "center",
+        "shots": [
+          {
+            "visual": {
+              "type": "forest",
+              "fog": 0.4,
+              "moonlight": 0.6
+            },
+            "weight": 2,
+            "effects": {
+              "vignette": 0.7,
+              "grain": 0.25,
+              "dust": 0.2,
+              "zoom": 0.02,
+              "drift": "in"
+            },
+            "transition": {
+              "type": "cut"
+            }
+          },
+          {
+            "visual": {
+              "type": "house",
+              "fog": 0.3,
+              "lit": true,
+              "moonlight": 0.5
+            },
+            "weight": 1,
+            "effects": {
+              "vignette": 0.7,
+              "grain": 0.25,
+              "dust": 0.2,
+              "zoom": 0.02,
+              "drift": "in"
+            },
+            "transition": {
+              "type": "crossfade",
+              "seconds": 1.4
+            }
+          }
+        ],
+        "ambience": null,
+        "soundCues": [],
+        "background": {
+          "type": "image",
+          "src": "images/scene-001.png",
+          "kenBurns": "in",
+          "dim": 0
+        },
+        "cast": [],
+        "acting": {
+          "emotion": "calm",
+          "intensity": 0.22,
+          "head": "left",
+          "eyes": "left",
+          "gesture": "none"
+        },
+        "padBefore": 0.0,
+        "padAfter": 0.04,
+        "holdSeconds": 3.0,
+        "lines": [
+          {
+            "character": null,
+            "text": "कल्पना कीजिए, एक ऐसा प्राणी जिसकी सांस में जहर है, जिसका स्पर्श मृत्यु है, जिसकी आंखों में समूचा ब्रह्मांड समाया है। और फिर कल्पना कीजिए कि उस प्राणी को खुद महादेव ने अपने गले में धारण किया।"
+          }
+        ],
+        "visualPrompt": "Cosmic Hindu mythology scene: colossal serpent Vasuki with iridescent black scales and glowing venomous fangs, universe reflected in his luminous eyes, coiled around Lord Shiva Mahadev's blue throat, crescent moon in matted hair, trident, Himalayan twilight chiaroscuro, sacred embers, dramatic low-angle composition.",
+        "visualKeywords": "Cosmic Hindu mythology scene: colossal serpent Vasuki with iridescent black scales and glowing venomous fangs, universe reflected in his luminous eyes, coiled around Lord Shiva Mahadev's blue throat, crescent moon in matted hair, trident, Himalayan twilight chiaroscuro, sacred embers, dramatic low-angle composition.",
+        "backgroundPrompt": "Cosmic Hindu mythology scene: colossal serpent Vasuki with iridescent black scales and glowing venomous fangs, universe reflected in his luminous eyes, coiled around Lord Shiva Mahadev's blue throat, crescent moon in matted hair, trident, Himalayan twilight chiaroscuro, sacred embers, dramatic low-angle composition.",
+        "characterPrompt": "integrated scene subject",
+        "prompt": "Cinematic documentary photography and digital painting, National Geographic aesthetic, elegant historical realism: Cosmic Hindu mythology scene: colossal serpent Vasuki with iridescent black scales and glowing venomous fangs, universe reflected in his luminous eyes, coiled around Lord Shiva Mahadev's blue throat, crescent moon in matted hair, trident, Himalayan twilight chiaroscuro, sacred embers, dramatic low-angle composition, wide cinematic shot, museum quality lighting, rich natural colors, highly detailed.",
+        "image": "images/scene-001.png"
+      },
+      {
+        "id": "scene-002",
+        "beat": "dread",
+        "headline": "",
+        "subtext": "",
+        "bullets": [],
+        "headlinePosition": "center",
+        "shots": [
+          {
+            "visual": {
+              "type": "corridor",
+              "flicker": 0.3,
+              "depth": 0.5
+            },
+            "weight": 2,
+            "effects": {
+              "vignette": 0.75,
+              "grain": 0.3,
+              "dust": 0.25,
+              "zoom": 0.025,
+              "drift": "in"
+            },
+            "transition": {
+              "type": "cut"
+            }
+          },
+          {
+            "visual": {
+              "type": "candle",
+              "glow": 0.85
+            },
+            "weight": 1,
+            "effects": {
+              "vignette": 0.75,
+              "grain": 0.3,
+              "dust": 0.25,
+              "zoom": 0.025,
+              "drift": "in"
+            },
+            "transition": {
+              "type": "crossfade",
+              "seconds": 1.4
+            }
+          }
+        ],
+        "ambience": null,
+        "soundCues": [],
+        "background": {
+          "type": "image",
+          "src": "images/scene-002.png",
+          "kenBurns": "in",
+          "dim": 0
+        },
+        "cast": [],
+        "acting": {
+          "emotion": "calm",
+          "intensity": 0.41,
+          "head": "center",
+          "eyes": "center",
+          "gesture": "none"
+        },
+        "padBefore": 0.0,
+        "padAfter": 0.04,
+        "holdSeconds": 3.0,
+        "lines": [
+          {
+            "character": null,
+            "text": "क्यों? क्योंकि वो कोई साधारण सर्प नहीं था। वो था वासुकी, नागों का राजा।"
+          }
+        ],
+        "visualPrompt": "Majestic serpent king Vasuki crowned with a jeweled golden nagamukut, hooded cobra form, gleaming scales, regal commanding expression, coiled atop a jeweled throne in the subterranean serpent realm Nagaloka, glowing gemstone pillars, torchlight, mist, cinematic low-angle heroic portrait.",
+        "visualKeywords": "Majestic serpent king Vasuki crowned with a jeweled golden nagamukut, hooded cobra form, gleaming scales, regal commanding expression, coiled atop a jeweled throne in the subterranean serpent realm Nagaloka, glowing gemstone pillars, torchlight, mist, cinematic low-angle heroic portrait.",
+        "backgroundPrompt": "Majestic serpent king Vasuki crowned with a jeweled golden nagamukut, hooded cobra form, gleaming scales, regal commanding expression, coiled atop a jeweled throne in the subterranean serpent realm Nagaloka, glowing gemstone pillars, torchlight, mist, cinematic low-angle heroic portrait.",
+        "characterPrompt": "integrated scene subject",
+        "prompt": "Cinematic documentary photography and digital painting, National Geographic aesthetic, elegant historical realism: Majestic serpent king Vasuki crowned with a jeweled golden nagamukut, hooded cobra form, gleaming scales, regal commanding expression, coiled atop a jeweled throne in the subterranean serpent realm Nagaloka, glowing gemstone pillars, torchlight, mist, cinematic low-angle heroic portrait, wide cinematic shot, museum quality lighting, rich natural colors, highly detailed.",
+        "image": "images/scene-002.png"
+      },
+      {
+        "id": "scene-003",
+        "beat": "reveal",
+        "headline": "",
+        "subtext": "",
+        "bullets": [],
+        "headlinePosition": "center",
+        "shots": [
+          {
+            "visual": {
+              "type": "figure",
+              "distance": 0.3,
+              "fog": 0.3,
+              "glow": 0.7
+            },
+            "weight": 2,
+            "effects": {
+              "vignette": 0.8,
+              "grain": 0.35,
+              "dust": 0.25,
+              "shake": 0.15,
+              "zoom": 0.04,
+              "drift": "in"
+            },
+            "transition": {
+              "type": "cut"
+            }
+          },
+          {
+            "visual": {
+              "type": "candle",
+              "glow": 1.0
+            },
+            "weight": 1,
+            "effects": {
+              "vignette": 0.8,
+              "grain": 0.35,
+              "dust": 0.25,
+              "shake": 0.15,
+              "zoom": 0.04,
+              "drift": "in"
+            },
+            "transition": {
+              "type": "crossfade",
+              "seconds": 1.4
+            }
+          },
+          {
+            "visual": {
+              "type": "figure",
+              "distance": 0.3,
+              "fog": 0.3,
+              "glow": 0.7
+            },
+            "weight": 1,
+            "effects": {
+              "vignette": 0.8,
+              "grain": 0.35,
+              "dust": 0.25,
+              "shake": 0.35,
+              "zoom": 0.04,
+              "drift": "in"
+            },
+            "transition": {
+              "type": "crossfade",
+              "seconds": 1.4
+            }
+          }
+        ],
+        "ambience": null,
+        "soundCues": [],
+        "background": {
+          "type": "image",
+          "src": "images/scene-003.png",
+          "kenBurns": "in",
+          "dim": 0
+        },
+        "cast": [],
+        "acting": {
+          "emotion": "calm",
+          "intensity": 0.87,
+          "head": "right",
+          "eyes": "right",
+          "gesture": "explain"
+        },
+        "padBefore": 0.0,
+        "padAfter": 0.04,
+        "holdSeconds": 3.0,
+        "lines": [
+          {
+            "character": null,
+            "text": "वो सर्प जिसने एक बार अपना पूरा शरीर रस्सी की तरह दे दिया, ताकि देवता और असुर मिलकर सृष्टि को बचा सके।"
+          }
+        ],
+        "visualPrompt": "Epic Samudra Manthan scene: giant serpent Vasuki stretched as a churning rope around Mount Mandara, Devas and Asuras pulling both ends, ocean of milk churning, sacred herbs and jewels rising, stormy cosmic sky, golden divine light, dynamic wide cinematic composition.",
+        "visualKeywords": "Epic Samudra Manthan scene: giant serpent Vasuki stretched as a churning rope around Mount Mandara, Devas and Asuras pulling both ends, ocean of milk churning, sacred herbs and jewels rising, stormy cosmic sky, golden divine light, dynamic wide cinematic composition.",
+        "backgroundPrompt": "Epic Samudra Manthan scene: giant serpent Vasuki stretched as a churning rope around Mount Mandara, Devas and Asuras pulling both ends, ocean of milk churning, sacred herbs and jewels rising, stormy cosmic sky, golden divine light, dynamic wide cinematic composition.",
+        "characterPrompt": "integrated scene subject",
+        "prompt": "Cinematic documentary photography and digital painting, National Geographic aesthetic, elegant historical realism: Epic Samudra Manthan scene: giant serpent Vasuki stretched as a churning rope around Mount Mandara, Devas and Asuras pulling both ends, ocean of milk churning, sacred herbs and jewels rising, stormy cosmic sky, golden divine light, dynamic wide cinematic composition, wide cinematic shot, museum quality lighting, rich natural colors, highly detailed.",
+        "image": "images/scene-003.png"
+      },
+      {
+        "id": "scene-004",
+        "beat": "react",
+        "headline": "",
+        "subtext": "",
+        "bullets": [],
+        "headlinePosition": "center",
+        "shots": [
+          {
+            "visual": {
+              "type": "fog",
+              "density": 0.4,
+              "glow": 0.6
+            },
+            "weight": 2,
+            "effects": {
+              "vignette": 0.7,
+              "grain": 0.25,
+              "dust": 0.2,
+              "zoom": 0.02,
+              "drift": "out"
+            },
+            "transition": {
+              "type": "cut"
+            }
+          },
+          {
+            "visual": {
+              "type": "house",
+              "fog": 0.3,
+              "lit": true
+            },
+            "weight": 1,
+            "effects": {
+              "vignette": 0.7,
+              "grain": 0.25,
+              "dust": 0.2,
+              "zoom": 0.02,
+              "drift": "out"
+            },
+            "transition": {
+              "type": "crossfade",
+              "seconds": 1.4
+            }
+          }
+        ],
+        "ambience": null,
+        "soundCues": [],
+        "background": {
+          "type": "image",
+          "src": "images/scene-004.png",
+          "kenBurns": "in",
+          "dim": 0
+        },
+        "cast": [],
+        "acting": {
+          "emotion": "calm",
+          "intensity": 0.5,
+          "head": "left",
+          "eyes": "left",
+          "gesture": "none"
+        },
+        "padBefore": 0.0,
+        "padAfter": 0.04,
+        "holdSeconds": 3.0,
+        "lines": [
+          {
+            "character": null,
+            "text": "वो राजा जिसने असहनीय दर्द में भी मुंह नहीं खोला। वो भक्त जिसके बारे में खुद भगवान कृष्ण ने गीता में कहा, सर्पों में मैं वासुकी हूं।"
+          }
+        ],
+        "visualPrompt": "Serpent king Vasuki enduring unbearable pain during cosmic churning, jaws clenched shut, tears glistening, scales strained, divine devotion on his face, Mount Mandara summit, storm clouds and lightning, sacred fire glow, dramatic chiaroscuro close-up, epic mythological realism.",
+        "visualKeywords": "Serpent king Vasuki enduring unbearable pain during cosmic churning, jaws clenched shut, tears glistening, scales strained, divine devotion on his face, Mount Mandara summit, storm clouds and lightning, sacred fire glow, dramatic chiaroscuro close-up, epic mythological realism.",
+        "backgroundPrompt": "Serpent king Vasuki enduring unbearable pain during cosmic churning, jaws clenched shut, tears glistening, scales strained, divine devotion on his face, Mount Mandara summit, storm clouds and lightning, sacred fire glow, dramatic chiaroscuro close-up, epic mythological realism.",
+        "characterPrompt": "integrated scene subject",
+        "prompt": "Cinematic documentary photography and digital painting, National Geographic aesthetic, elegant historical realism: Serpent king Vasuki enduring unbearable pain during cosmic churning, jaws clenched shut, tears glistening, scales strained, divine devotion on his face, Mount Mandara summit, storm clouds and lightning, sacred fire glow, dramatic chiaroscuro close-up, epic mythological realism, wide cinematic shot, museum quality lighting, rich natural colors, highly detailed.",
+        "image": "images/scene-004.png"
+      }
+    ],
+    "audioModel": "indicf5",
+    "visualMode": "image",
+    "blueprint": {
+      "minutes": 0.87,
+      "seconds": 52.2,
+      "sceneCount": 4,
+      "totalWords": 100,
+      "wordsPerScene": 25,
+      "wpm": 115,
+      "movements": [
+        {
+          "key": "hook",
+          "weight": 0.05,
+          "scenes": [
+            1
+          ],
+          "sceneCount": 1,
+          "words": 25,
+          "range": [
+            1,
+            1
+          ]
+        },
+        {
+          "key": "inciting",
+          "weight": 0.12,
+          "scenes": [
+            2
+          ],
+          "sceneCount": 1,
+          "words": 25,
+          "range": [
+            2,
+            2
+          ]
+        },
+        {
+          "key": "climax",
+          "weight": 0.16,
+          "scenes": [
+            3
+          ],
+          "sceneCount": 1,
+          "words": 25,
+          "range": [
+            3,
+            3
+          ]
+        },
+        {
+          "key": "resolution",
+          "weight": 0.14,
+          "scenes": [
+            4
+          ],
+          "sceneCount": 1,
+          "words": 25,
+          "range": [
+            4,
+            4
+          ]
+        }
+      ]
+    },
+    "research": {
+      "seed": "Vasuki the Serpent King",
+      "genre": "documentary",
+      "keywords": {
+        "seed": "Vasuki the Serpent King",
+        "youtube_trending": [
+          "vasuki the serpent king",
+          "vasuki the serpent king full movie in hindi",
+          "vasuki the king of naglok",
+          "vasuki the cute vlogger",
+          "the serpent queen",
+          "the serpent trailer",
+          "the serpent king starving little mate",
+          "the serpent",
+          "the serpent queen explained in hindi",
+          "the serpent and the rope"
+        ],
+        "google_search": [
+          "vasuki the serpent king",
+          "vasuki the serpent king movie",
+          "vasuki snake king",
+          "who is vasuki snake",
+          "what kind of snake is vasuki",
+          "what type of snake is vasuki",
+          "story of vasuki snake",
+          "vasuki snake male or female"
+        ],
+        "questions_and_curiosity": [],
+        "long_tail_keywords": [
+          "the serpent trailer",
+          "the serpent and the wings of night",
+          "the serpent",
+          "the serpent queen explained in hindi",
+          "vasuki the serpent king movie",
+          "the serpent king starving little mate full movie",
+          "the serpent lord's substitute bride",
+          "who is vasuki snake",
+          "the serpent and the rope",
+          "vasuki snake male or female",
+          "story of vasuki snake",
+          "vasuki the king of naglok"
+        ]
+      },
+      "ai_synthesis": {
+        "concepts": [
+          {
+            "title": "वासुकी: जिसकी एक फुंकार से कांपते हैं देवता",
+            "hook": "जिस सांप के डर से इंद्र का सिंहासन हिलता था, वो कैसे बना शिव का हार?",
+            "core_angle": "The psychological twist: Vasuki is not just a serpent king but the ultimate symbol of surrender—the one who could destroy gods chose to become a necklace, revealing that true power lies in devotion, not domination.",
+            "recommended_topic_arg": "Vasuki the serpent king: how the king of nagas became Shiva's ornament, exploring the paradox of power and surrender",
+            "target_emotion": "dread"
+          },
+          {
+            "title": "समुद्र मंथन का वो सांप जिसने ब्रह्मांड को बचाया",
+            "hook": "जब देवता और असुर मिलकर अमृत निकाल रहे थे, तब वासुकी ने अपना शरीर रस्सी बना दिया—लेकिन क्यों?",
+            "core_angle": "The story tension: Vasuki sacrificed his body to churn the ocean, but the real twist is that his poison nearly destroyed the world—only Shiva's intervention saved it, showing that even divine cooperation can unleash catastrophe.",
+            "recommended_topic_arg": "Samudra Manthan: Vasuki's role as the churning rope and the hidden danger of his poison that almost ended creation",
+            "target_emotion": "shock"
+          },
+          {
+            "title": "वासुकी की मौत का रहस्य: क्या सच में सांप मरा था?",
+            "hook": "क्या आप जानते हैं कि वासुकी को कई बार मरने का श्राप मिला, लेकिन वो फिर भी जिंदा है?",
+            "core_angle": "The psychological twist: Vasuki's immortality is a curse, not a boon—he is doomed to shed his skin and live through ages, watching everything he loves perish, making him the most tragic figure in Hindu mythology.",
+            "recommended_topic_arg": "The immortality curse of Vasuki: why the serpent king cannot die and the loneliness of eternal life",
+            "target_emotion": "curiosity"
+          },
+          {
+            "title": "जब वासुकी ने शिव को अपना ज़हर दिया",
+            "hook": "शिव ने हलाहल पिया, लेकिन उस ज़हर का असली स्रोत कौन था? जानिए वो कहानी जो आपने कभी नहीं सुनी।",
+            "core_angle": "The story tension: The poison that Shiva drank came from Vasuki's mouth during the churning—but Vasuki didn't spit it out; he offered it willingly, testing whether the gods deserved his sacrifice.",
+            "recommended_topic_arg": "Vasuki and the Halahala poison: the untold story of the serpent king's test of the gods during Samudra Manthan",
+            "target_emotion": "wonder"
+          },
+          {
+            "title": "वासुकी के 5 रहस्य जो आपको हिला देंगे",
+            "hook": "वासुकी सिर्फ एक सांप नहीं, बल्कि एक ऐसा राजा है जिसके पास अपनी सेना, महल और रानी थी—जानिए उसकी दुनिया के 5 अनसुने रहस्य।",
+            "core_angle": "The psychological twist: Vasuki ruled an underwater kingdom (Naglok) with advanced civilization, and his story mirrors human politics—betrayal, alliances, and war—making him a relatable yet terrifying monarch.",
+            "recommended_topic_arg": "5 untold secrets of Vasuki's underwater kingdom Naglok: his queen, army, and political intrigues",
+            "target_emotion": "excitement"
+          }
+        ],
+        "seo_tags": [
+          "vasuki the serpent king",
+          "vasuki snake king story in hindi",
+          "who is vasuki snake",
+          "vasuki samudra manthan",
+          "vasuki shiva necklace",
+          "naglok king vasuki",
+          "vasuki serpent mythology",
+          "hindi documentary serpent king",
+          "vasuki poison halahala",
+          "vasuki immortality curse"
+        ],
+        "recommended_hashtags": [
+          "#Vasuki",
+          "#SerpentKing",
+          "#HinduMythology",
+          "#Naglok",
+          "#Shiva"
+        ]
+      }
+    },
+    "keywords": [
+      "vasuki the serpent king",
+      "vasuki the serpent king full movie in hindi",
+      "vasuki the king of naglok",
+      "vasuki the cute vlogger",
+      "the serpent queen",
+      "the serpent trailer",
+      "the serpent king starving little mate",
+      "the serpent",
+      "the serpent queen explained in hindi",
+      "the serpent and the rope",
+      "vasuki the serpent king movie",
+      "vasuki snake king",
+      "who is vasuki snake",
+      "what kind of snake is vasuki",
+      "what type of snake is vasuki",
+      "story of vasuki snake",
+      "vasuki snake male or female",
+      "the serpent and the wings of night",
+      "the serpent king starving little mate full movie",
+      "the serpent lord's substitute bride"
+    ]
+  },
+  "timings": {
+    "totalDuration": 32.893,
+    "totalWords": 100,
+    "scenes": [
+      {
+        "id": "scene-001",
+        "index": 0,
+        "start": 0.0,
+        "duration": 12.924,
+        "audioStart": 0.12,
+        "audio": "audio/voice/scene-001.wav",
+        "words": [
+          {
+            "text": "kalpana",
+            "start": 0.0,
+            "end": 0.5474
+          },
+          {
+            "text": "kijiye,",
+            "start": 0.5474,
+            "end": 1.0735
+          },
+          {
+            "text": "ek",
+            "start": 1.0735,
+            "end": 1.2687
+          },
+          {
+            "text": "aisa",
+            "start": 1.2687,
+            "end": 1.5785
+          },
+          {
+            "text": "prani",
+            "start": 1.5785,
+            "end": 1.9604
+          },
+          {
+            "text": "jisaki",
+            "start": 1.9604,
+            "end": 2.3423
+          },
+          {
+            "text": "sans",
+            "start": 2.3423,
+            "end": 2.6096
+          },
+          {
+            "text": "mein",
+            "start": 2.6096,
+            "end": 2.826
+          },
+          {
+            "text": "jahar",
+            "start": 2.826,
+            "end": 3.1782
+          },
+          {
+            "text": "hai,",
+            "start": 3.1782,
+            "end": 3.3946
+          },
+          {
+            "text": "jisaka",
+            "start": 3.3946,
+            "end": 3.8062
+          },
+          {
+            "text": "sparsh",
+            "start": 3.8062,
+            "end": 4.1245
+          },
+          {
+            "text": "mrityu",
+            "start": 4.1245,
+            "end": 4.5573
+          },
+          {
+            "text": "hai,",
+            "start": 4.5573,
+            "end": 4.7737
+          },
+          {
+            "text": "jisaki",
+            "start": 4.7737,
+            "end": 5.1556
+          },
+          {
+            "text": "aankhon",
+            "start": 5.1556,
+            "end": 5.5587
+          },
+          {
+            "text": "mein",
+            "start": 5.5587,
+            "end": 5.7751
+          },
+          {
+            "text": "samucha",
+            "start": 5.7751,
+            "end": 6.2716
+          },
+          {
+            "text": "brahmand",
+            "start": 6.2716,
+            "end": 6.7765
+          },
+          {
+            "text": "samaya",
+            "start": 6.7765,
+            "end": 7.273
+          },
+          {
+            "text": "hai.",
+            "start": 7.273,
+            "end": 7.4385
+          },
+          {
+            "text": "aur",
+            "start": 7.4385,
+            "end": 7.6039
+          },
+          {
+            "text": "phir",
+            "start": 7.6039,
+            "end": 7.8713
+          },
+          {
+            "text": "kalpana",
+            "start": 7.8713,
+            "end": 8.4186
+          },
+          {
+            "text": "kijiye",
+            "start": 8.4186,
+            "end": 8.8939
+          },
+          {
+            "text": "ki",
+            "start": 8.8939,
+            "end": 9.0594
+          },
+          {
+            "text": "us",
+            "start": 9.0594,
+            "end": 9.2249
+          },
+          {
+            "text": "prani",
+            "start": 9.2249,
+            "end": 9.6068
+          },
+          {
+            "text": "ko",
+            "start": 9.6068,
+            "end": 9.7723
+          },
+          {
+            "text": "khud",
+            "start": 9.7723,
+            "end": 10.0396
+          },
+          {
+            "text": "mahadev",
+            "start": 10.0396,
+            "end": 10.587
+          },
+          {
+            "text": "ne",
+            "start": 10.587,
+            "end": 10.7822
+          },
+          {
+            "text": "apne",
+            "start": 10.7822,
+            "end": 11.1428
+          },
+          {
+            "text": "gale",
+            "start": 11.1428,
+            "end": 11.4738
+          },
+          {
+            "text": "mein",
+            "start": 11.4738,
+            "end": 11.6902
+          },
+          {
+            "text": "dharan",
+            "start": 11.6902,
+            "end": 12.123
+          },
+          {
+            "text": "kiya.",
+            "start": 12.123,
+            "end": 12.454
+          }
+        ],
+        "lines": [
+          {
+            "characterId": null,
+            "audio": "audio/voice/scene-001.wav",
+            "start": 0.12,
+            "duration": 12.454,
+            "words": [
+              {
+                "text": "कल्पना",
+                "start": 0.0,
+                "end": 0.5474
+              },
+              {
+                "text": "कीजिए,",
+                "start": 0.5474,
+                "end": 1.0735
+              },
+              {
+                "text": "एक",
+                "start": 1.0735,
+                "end": 1.2687
+              },
+              {
+                "text": "ऐसा",
+                "start": 1.2687,
+                "end": 1.5785
+              },
+              {
+                "text": "प्राणी",
+                "start": 1.5785,
+                "end": 1.9604
+              },
+              {
+                "text": "जिसकी",
+                "start": 1.9604,
+                "end": 2.3423
+              },
+              {
+                "text": "सांस",
+                "start": 2.3423,
+                "end": 2.6096
+              },
+              {
+                "text": "में",
+                "start": 2.6096,
+                "end": 2.826
+              },
+              {
+                "text": "जहर",
+                "start": 2.826,
+                "end": 3.1782
+              },
+              {
+                "text": "है,",
+                "start": 3.1782,
+                "end": 3.3946
+              },
+              {
+                "text": "जिसका",
+                "start": 3.3946,
+                "end": 3.8062
+              },
+              {
+                "text": "स्पर्श",
+                "start": 3.8062,
+                "end": 4.1245
+              },
+              {
+                "text": "मृत्यु",
+                "start": 4.1245,
+                "end": 4.5573
+              },
+              {
+                "text": "है,",
+                "start": 4.5573,
+                "end": 4.7737
+              },
+              {
+                "text": "जिसकी",
+                "start": 4.7737,
+                "end": 5.1556
+              },
+              {
+                "text": "आंखों",
+                "start": 5.1556,
+                "end": 5.5587
+              },
+              {
+                "text": "में",
+                "start": 5.5587,
+                "end": 5.7751
+              },
+              {
+                "text": "समूचा",
+                "start": 5.7751,
+                "end": 6.2716
+              },
+              {
+                "text": "ब्रह्मांड",
+                "start": 6.2716,
+                "end": 6.7765
+              },
+              {
+                "text": "समाया",
+                "start": 6.7765,
+                "end": 7.273
+              },
+              {
+                "text": "है।",
+                "start": 7.273,
+                "end": 7.4385
+              },
+              {
+                "text": "और",
+                "start": 7.4385,
+                "end": 7.6039
+              },
+              {
+                "text": "फिर",
+                "start": 7.6039,
+                "end": 7.8713
+              },
+              {
+                "text": "कल्पना",
+                "start": 7.8713,
+                "end": 8.4186
+              },
+              {
+                "text": "कीजिए",
+                "start": 8.4186,
+                "end": 8.8939
+              },
+              {
+                "text": "कि",
+                "start": 8.8939,
+                "end": 9.0594
+              },
+              {
+                "text": "उस",
+                "start": 9.0594,
+                "end": 9.2249
+              },
+              {
+                "text": "प्राणी",
+                "start": 9.2249,
+                "end": 9.6068
+              },
+              {
+                "text": "को",
+                "start": 9.6068,
+                "end": 9.7723
+              },
+              {
+                "text": "खुद",
+                "start": 9.7723,
+                "end": 10.0396
+              },
+              {
+                "text": "महादेव",
+                "start": 10.0396,
+                "end": 10.587
+              },
+              {
+                "text": "ने",
+                "start": 10.587,
+                "end": 10.7822
+              },
+              {
+                "text": "अपने",
+                "start": 10.7822,
+                "end": 11.1428
+              },
+              {
+                "text": "गले",
+                "start": 11.1428,
+                "end": 11.4738
+              },
+              {
+                "text": "में",
+                "start": 11.4738,
+                "end": 11.6902
+              },
+              {
+                "text": "धारण",
+                "start": 11.6902,
+                "end": 12.123
+              },
+              {
+                "text": "किया।",
+                "start": 12.123,
+                "end": 12.454
+              }
+            ],
+            "mouthCues": [
+              {
+                "start": 0.0,
+                "end": 0.01,
+                "value": "X"
+              },
+              {
+                "start": 0.01,
+                "end": 0.06,
+                "value": "C"
+              },
+              {
+                "start": 0.06,
+                "end": 0.14,
+                "value": "A"
+              },
+              {
+                "start": 0.14,
+                "end": 0.27,
+                "value": "B"
+              },
+              {
+                "start": 0.27,
+                "end": 0.48,
+                "value": "D"
+              },
+              {
+                "start": 0.48,
+                "end": 0.55,
+                "value": "C"
+              },
+              {
+                "start": 0.55,
+                "end": 0.9,
+                "value": "B"
+              },
+              {
+                "start": 0.9,
+                "end": 1.0,
+                "value": "D"
+              },
+              {
+                "start": 1.0,
+                "end": 1.05,
+                "value": "C"
+              },
+              {
+                "start": 1.05,
+                "end": 1.09,
+                "value": "A"
+              },
+              {
+                "start": 1.09,
+                "end": 1.17,
+                "value": "D"
+              },
+              {
+                "start": 1.17,
+                "end": 1.25,
+                "value": "A"
+              },
+              {
+                "start": 1.25,
+                "end": 1.4,
+                "value": "B"
+              },
+              {
+                "start": 1.4,
+                "end": 1.68,
+                "value": "C"
+              },
+              {
+                "start": 1.68,
+                "end": 1.82,
+                "value": "B"
+              },
+              {
+                "start": 1.82,
+                "end": 1.89,
+                "value": "C"
+              },
+              {
+                "start": 1.89,
+                "end": 2.03,
+                "value": "F"
+              },
+              {
+                "start": 2.03,
+                "end": 2.31,
+                "value": "B"
+              },
+              {
+                "start": 2.31,
+                "end": 2.39,
+                "value": "A"
+              },
+              {
+                "start": 2.39,
+                "end": 2.58,
+                "value": "B"
+              },
+              {
+                "start": 2.58,
+                "end": 2.72,
+                "value": "C"
+              },
+              {
+                "start": 2.72,
+                "end": 2.93,
+                "value": "B"
+              },
+              {
+                "start": 2.93,
+                "end": 3.07,
+                "value": "E"
+              },
+              {
+                "start": 3.07,
+                "end": 3.56,
+                "value": "B"
+              },
+              {
+                "start": 3.56,
+                "end": 3.64,
+                "value": "A"
+              },
+              {
+                "start": 3.64,
+                "end": 3.91,
+                "value": "B"
+              },
+              {
+                "start": 3.91,
+                "end": 4.12,
+                "value": "C"
+              },
+              {
+                "start": 4.12,
+                "end": 4.33,
+                "value": "B"
+              },
+              {
+                "start": 4.33,
+                "end": 4.41,
+                "value": "A"
+              },
+              {
+                "start": 4.41,
+                "end": 4.46,
+                "value": "C"
+              },
+              {
+                "start": 4.46,
+                "end": 4.78,
+                "value": "B"
+              },
+              {
+                "start": 4.78,
+                "end": 4.86,
+                "value": "A"
+              },
+              {
+                "start": 4.86,
+                "end": 5.07,
+                "value": "B"
+              },
+              {
+                "start": 5.07,
+                "end": 5.53,
+                "value": "E"
+              },
+              {
+                "start": 5.53,
+                "end": 5.63,
+                "value": "B"
+              },
+              {
+                "start": 5.63,
+                "end": 5.7,
+                "value": "A"
+              },
+              {
+                "start": 5.7,
+                "end": 5.76,
+                "value": "B"
+              },
+              {
+                "start": 5.76,
+                "end": 5.95,
+                "value": "C"
+              },
+              {
+                "start": 5.95,
+                "end": 6.03,
+                "value": "A"
+              },
+              {
+                "start": 6.03,
+                "end": 6.17,
+                "value": "C"
+              },
+              {
+                "start": 6.17,
+                "end": 6.24,
+                "value": "E"
+              },
+              {
+                "start": 6.24,
+                "end": 7.01,
+                "value": "B"
+              },
+              {
+                "start": 7.01,
+                "end": 7.29,
+                "value": "C"
+              },
+              {
+                "start": 7.29,
+                "end": 7.92,
+                "value": "B"
+              },
+              {
+                "start": 7.92,
+                "end": 7.99,
+                "value": "H"
+              },
+              {
+                "start": 7.99,
+                "end": 8.13,
+                "value": "C"
+              },
+              {
+                "start": 8.13,
+                "end": 8.34,
+                "value": "B"
+              },
+              {
+                "start": 8.34,
+                "end": 8.48,
+                "value": "C"
+              },
+              {
+                "start": 8.48,
+                "end": 9.55,
+                "value": "B"
+              },
+              {
+                "start": 9.55,
+                "end": 9.9,
+                "value": "C"
+              },
+              {
+                "start": 9.9,
+                "end": 9.97,
+                "value": "B"
+              },
+              {
+                "start": 9.97,
+                "end": 10.18,
+                "value": "C"
+              },
+              {
+                "start": 10.18,
+                "end": 10.6,
+                "value": "B"
+              },
+              {
+                "start": 10.6,
+                "end": 10.81,
+                "value": "C"
+              },
+              {
+                "start": 10.81,
+                "end": 11.16,
+                "value": "B"
+              },
+              {
+                "start": 11.16,
+                "end": 11.65,
+                "value": "F"
+              },
+              {
+                "start": 11.65,
+                "end": 11.73,
+                "value": "A"
+              },
+              {
+                "start": 11.73,
+                "end": 11.91,
+                "value": "F"
+              },
+              {
+                "start": 11.91,
+                "end": 12.12,
+                "value": "B"
+              },
+              {
+                "start": 12.12,
+                "end": 12.2,
+                "value": "C"
+              },
+              {
+                "start": 12.2,
+                "end": 12.22,
+                "value": "A"
+              },
+              {
+                "start": 12.22,
+                "end": 12.3,
+                "value": "C"
+              },
+              {
+                "start": 12.3,
+                "end": 12.37,
+                "value": "A"
+              },
+              {
+                "start": 12.37,
+                "end": 12.44,
+                "value": "C"
+              },
+              {
+                "start": 12.44,
+                "end": 12.45,
+                "value": "X"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "scene-002",
+        "index": 1,
+        "start": 12.924,
+        "duration": 4.72,
+        "audioStart": 13.044,
+        "audio": "audio/voice/scene-002.wav",
+        "words": [
+          {
+            "text": "kyun?",
+            "start": 0.0,
+            "end": 0.3288
+          },
+          {
+            "text": "kyunki",
+            "start": 0.3288,
+            "end": 0.7377
+          },
+          {
+            "text": "woh",
+            "start": 0.7377,
+            "end": 0.8941
+          },
+          {
+            "text": "koee",
+            "start": 0.8941,
+            "end": 1.1587
+          },
+          {
+            "text": "sadharan",
+            "start": 1.1587,
+            "end": 1.7241
+          },
+          {
+            "text": "sarp",
+            "start": 1.7241,
+            "end": 1.9767
+          },
+          {
+            "text": "nahi",
+            "start": 1.9767,
+            "end": 2.3094
+          },
+          {
+            "text": "tha.",
+            "start": 2.3094,
+            "end": 2.5139
+          },
+          {
+            "text": "woh",
+            "start": 2.5139,
+            "end": 2.6703
+          },
+          {
+            "text": "tha",
+            "start": 2.6703,
+            "end": 2.8748
+          },
+          {
+            "text": "vasuki,",
+            "start": 2.8748,
+            "end": 3.392
+          },
+          {
+            "text": "nagon",
+            "start": 3.392,
+            "end": 3.7528
+          },
+          {
+            "text": "ka",
+            "start": 3.7528,
+            "end": 3.9092
+          },
+          {
+            "text": "raja.",
+            "start": 3.9092,
+            "end": 4.25
+          }
+        ],
+        "lines": [
+          {
+            "characterId": null,
+            "audio": "audio/voice/scene-002.wav",
+            "start": 13.044,
+            "duration": 4.25,
+            "words": [
+              {
+                "text": "क्यों?",
+                "start": 0.0,
+                "end": 0.3288
+              },
+              {
+                "text": "क्योंकि",
+                "start": 0.3288,
+                "end": 0.7377
+              },
+              {
+                "text": "वो",
+                "start": 0.7377,
+                "end": 0.8941
+              },
+              {
+                "text": "कोई",
+                "start": 0.8941,
+                "end": 1.1587
+              },
+              {
+                "text": "साधारण",
+                "start": 1.1587,
+                "end": 1.7241
+              },
+              {
+                "text": "सर्प",
+                "start": 1.7241,
+                "end": 1.9767
+              },
+              {
+                "text": "नहीं",
+                "start": 1.9767,
+                "end": 2.3094
+              },
+              {
+                "text": "था।",
+                "start": 2.3094,
+                "end": 2.5139
+              },
+              {
+                "text": "वो",
+                "start": 2.5139,
+                "end": 2.6703
+              },
+              {
+                "text": "था",
+                "start": 2.6703,
+                "end": 2.8748
+              },
+              {
+                "text": "वासुकी,",
+                "start": 2.8748,
+                "end": 3.392
+              },
+              {
+                "text": "नागों",
+                "start": 3.392,
+                "end": 3.7528
+              },
+              {
+                "text": "का",
+                "start": 3.7528,
+                "end": 3.9092
+              },
+              {
+                "text": "राजा।",
+                "start": 3.9092,
+                "end": 4.25
+              }
+            ],
+            "mouthCues": [
+              {
+                "start": 0.0,
+                "end": 0.8,
+                "value": "B"
+              },
+              {
+                "start": 0.8,
+                "end": 0.88,
+                "value": "A"
+              },
+              {
+                "start": 0.88,
+                "end": 1.18,
+                "value": "B"
+              },
+              {
+                "start": 1.18,
+                "end": 1.28,
+                "value": "A"
+              },
+              {
+                "start": 1.28,
+                "end": 1.68,
+                "value": "D"
+              },
+              {
+                "start": 1.68,
+                "end": 1.82,
+                "value": "E"
+              },
+              {
+                "start": 1.82,
+                "end": 1.89,
+                "value": "B"
+              },
+              {
+                "start": 1.89,
+                "end": 2.24,
+                "value": "C"
+              },
+              {
+                "start": 2.24,
+                "end": 2.45,
+                "value": "B"
+              },
+              {
+                "start": 2.45,
+                "end": 2.59,
+                "value": "C"
+              },
+              {
+                "start": 2.59,
+                "end": 2.66,
+                "value": "E"
+              },
+              {
+                "start": 2.66,
+                "end": 2.73,
+                "value": "F"
+              },
+              {
+                "start": 2.73,
+                "end": 3.01,
+                "value": "E"
+              },
+              {
+                "start": 3.01,
+                "end": 3.22,
+                "value": "B"
+              },
+              {
+                "start": 3.22,
+                "end": 3.3,
+                "value": "A"
+              },
+              {
+                "start": 3.3,
+                "end": 3.35,
+                "value": "C"
+              },
+              {
+                "start": 3.35,
+                "end": 3.4,
+                "value": "B"
+              },
+              {
+                "start": 3.4,
+                "end": 3.54,
+                "value": "E"
+              },
+              {
+                "start": 3.54,
+                "end": 4.24,
+                "value": "B"
+              },
+              {
+                "start": 4.24,
+                "end": 4.25,
+                "value": "X"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "scene-003",
+        "index": 2,
+        "start": 17.644,
+        "duration": 6.65,
+        "audioStart": 17.764,
+        "audio": "audio/voice/scene-003.wav",
+        "words": [
+          {
+            "text": "woh",
+            "start": 0.0,
+            "end": 0.1505
+          },
+          {
+            "text": "sarp",
+            "start": 0.1505,
+            "end": 0.3937
+          },
+          {
+            "text": "jisane",
+            "start": 0.3937,
+            "end": 0.7682
+          },
+          {
+            "text": "ek",
+            "start": 0.7682,
+            "end": 0.9457
+          },
+          {
+            "text": "bar",
+            "start": 0.9457,
+            "end": 1.1696
+          },
+          {
+            "text": "apna",
+            "start": 1.1696,
+            "end": 1.4977
+          },
+          {
+            "text": "pura",
+            "start": 1.4977,
+            "end": 1.8258
+          },
+          {
+            "text": "sharir",
+            "start": 1.8258,
+            "end": 2.1732
+          },
+          {
+            "text": "rassi",
+            "start": 2.1732,
+            "end": 2.4936
+          },
+          {
+            "text": "ki",
+            "start": 2.4936,
+            "end": 2.6171
+          },
+          {
+            "text": "tarah",
+            "start": 2.6171,
+            "end": 2.9375
+          },
+          {
+            "text": "de",
+            "start": 2.9375,
+            "end": 3.1151
+          },
+          {
+            "text": "diya,",
+            "start": 3.1151,
+            "end": 3.4625
+          },
+          {
+            "text": "taki",
+            "start": 3.4625,
+            "end": 3.7636
+          },
+          {
+            "text": "devata",
+            "start": 3.7636,
+            "end": 4.165
+          },
+          {
+            "text": "aur",
+            "start": 4.165,
+            "end": 4.3156
+          },
+          {
+            "text": "asur",
+            "start": 4.3156,
+            "end": 4.5896
+          },
+          {
+            "text": "milakar",
+            "start": 4.5896,
+            "end": 5.0606
+          },
+          {
+            "text": "srishti",
+            "start": 5.0606,
+            "end": 5.4273
+          },
+          {
+            "text": "ko",
+            "start": 5.4273,
+            "end": 5.5778
+          },
+          {
+            "text": "bacha",
+            "start": 5.5778,
+            "end": 5.8789
+          },
+          {
+            "text": "sake.",
+            "start": 5.8789,
+            "end": 6.18
+          }
+        ],
+        "lines": [
+          {
+            "characterId": null,
+            "audio": "audio/voice/scene-003.wav",
+            "start": 17.764,
+            "duration": 6.18,
+            "words": [
+              {
+                "text": "वो",
+                "start": 0.0,
+                "end": 0.1505
+              },
+              {
+                "text": "सर्प",
+                "start": 0.1505,
+                "end": 0.3937
+              },
+              {
+                "text": "जिसने",
+                "start": 0.3937,
+                "end": 0.7682
+              },
+              {
+                "text": "एक",
+                "start": 0.7682,
+                "end": 0.9457
+              },
+              {
+                "text": "बार",
+                "start": 0.9457,
+                "end": 1.1696
+              },
+              {
+                "text": "अपना",
+                "start": 1.1696,
+                "end": 1.4977
+              },
+              {
+                "text": "पूरा",
+                "start": 1.4977,
+                "end": 1.8258
+              },
+              {
+                "text": "शरीर",
+                "start": 1.8258,
+                "end": 2.1732
+              },
+              {
+                "text": "रस्सी",
+                "start": 2.1732,
+                "end": 2.4936
+              },
+              {
+                "text": "की",
+                "start": 2.4936,
+                "end": 2.6171
+              },
+              {
+                "text": "तरह",
+                "start": 2.6171,
+                "end": 2.9375
+              },
+              {
+                "text": "दे",
+                "start": 2.9375,
+                "end": 3.1151
+              },
+              {
+                "text": "दिया,",
+                "start": 3.1151,
+                "end": 3.4625
+              },
+              {
+                "text": "ताकि",
+                "start": 3.4625,
+                "end": 3.7636
+              },
+              {
+                "text": "देवता",
+                "start": 3.7636,
+                "end": 4.165
+              },
+              {
+                "text": "और",
+                "start": 4.165,
+                "end": 4.3156
+              },
+              {
+                "text": "असुर",
+                "start": 4.3156,
+                "end": 4.5896
+              },
+              {
+                "text": "मिलकर",
+                "start": 4.5896,
+                "end": 5.0606
+              },
+              {
+                "text": "सृष्टि",
+                "start": 5.0606,
+                "end": 5.4273
+              },
+              {
+                "text": "को",
+                "start": 5.4273,
+                "end": 5.5778
+              },
+              {
+                "text": "बचा",
+                "start": 5.5778,
+                "end": 5.8789
+              },
+              {
+                "text": "सके।",
+                "start": 5.8789,
+                "end": 6.18
+              }
+            ],
+            "mouthCues": [
+              {
+                "start": 0.0,
+                "end": 0.02,
+                "value": "X"
+              },
+              {
+                "start": 0.02,
+                "end": 0.08,
+                "value": "B"
+              },
+              {
+                "start": 0.08,
+                "end": 0.14,
+                "value": "E"
+              },
+              {
+                "start": 0.14,
+                "end": 0.35,
+                "value": "C"
+              },
+              {
+                "start": 0.35,
+                "end": 0.42,
+                "value": "B"
+              },
+              {
+                "start": 0.42,
+                "end": 0.63,
+                "value": "C"
+              },
+              {
+                "start": 0.63,
+                "end": 0.7,
+                "value": "B"
+              },
+              {
+                "start": 0.7,
+                "end": 0.78,
+                "value": "A"
+              },
+              {
+                "start": 0.78,
+                "end": 0.97,
+                "value": "E"
+              },
+              {
+                "start": 0.97,
+                "end": 1.04,
+                "value": "H"
+              },
+              {
+                "start": 1.04,
+                "end": 1.18,
+                "value": "B"
+              },
+              {
+                "start": 1.18,
+                "end": 1.32,
+                "value": "C"
+              },
+              {
+                "start": 1.32,
+                "end": 1.39,
+                "value": "B"
+              },
+              {
+                "start": 1.39,
+                "end": 1.6,
+                "value": "F"
+              },
+              {
+                "start": 1.6,
+                "end": 2.3,
+                "value": "B"
+              },
+              {
+                "start": 2.3,
+                "end": 2.37,
+                "value": "D"
+              },
+              {
+                "start": 2.37,
+                "end": 2.44,
+                "value": "B"
+              },
+              {
+                "start": 2.44,
+                "end": 2.72,
+                "value": "C"
+              },
+              {
+                "start": 2.72,
+                "end": 2.79,
+                "value": "E"
+              },
+              {
+                "start": 2.79,
+                "end": 3.07,
+                "value": "B"
+              },
+              {
+                "start": 3.07,
+                "end": 3.15,
+                "value": "A"
+              },
+              {
+                "start": 3.15,
+                "end": 3.35,
+                "value": "B"
+              },
+              {
+                "start": 3.35,
+                "end": 3.7,
+                "value": "F"
+              },
+              {
+                "start": 3.7,
+                "end": 4.05,
+                "value": "B"
+              },
+              {
+                "start": 4.05,
+                "end": 4.13,
+                "value": "A"
+              },
+              {
+                "start": 4.13,
+                "end": 4.83,
+                "value": "B"
+              },
+              {
+                "start": 4.83,
+                "end": 4.93,
+                "value": "D"
+              },
+              {
+                "start": 4.93,
+                "end": 4.97,
+                "value": "C"
+              },
+              {
+                "start": 4.97,
+                "end": 5.78,
+                "value": "A"
+              },
+              {
+                "start": 5.78,
+                "end": 6.17,
+                "value": "B"
+              },
+              {
+                "start": 6.17,
+                "end": 6.18,
+                "value": "X"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "scene-004",
+        "index": 3,
+        "start": 24.294,
+        "duration": 8.599,
+        "audioStart": 24.414,
+        "audio": "audio/voice/scene-004.wav",
+        "words": [
+          {
+            "text": "woh",
+            "start": 0.0,
+            "end": 0.1559
+          },
+          {
+            "text": "raja",
+            "start": 0.1559,
+            "end": 0.4956
+          },
+          {
+            "text": "jisane",
+            "start": 0.4956,
+            "end": 0.8832
+          },
+          {
+            "text": "asahaniy",
+            "start": 0.8832,
+            "end": 1.4787
+          },
+          {
+            "text": "dard",
+            "start": 1.4787,
+            "end": 1.7305
+          },
+          {
+            "text": "mein",
+            "start": 1.7305,
+            "end": 1.9343
+          },
+          {
+            "text": "bhi",
+            "start": 1.9343,
+            "end": 2.1382
+          },
+          {
+            "text": "munh",
+            "start": 2.1382,
+            "end": 2.3899
+          },
+          {
+            "text": "nahi",
+            "start": 2.3899,
+            "end": 2.7217
+          },
+          {
+            "text": "khola.",
+            "start": 2.7217,
+            "end": 3.1093
+          },
+          {
+            "text": "woh",
+            "start": 3.1093,
+            "end": 3.2652
+          },
+          {
+            "text": "bhakt",
+            "start": 3.2652,
+            "end": 3.5649
+          },
+          {
+            "text": "jisake",
+            "start": 3.5649,
+            "end": 3.9526
+          },
+          {
+            "text": "bare",
+            "start": 3.9526,
+            "end": 4.2923
+          },
+          {
+            "text": "mein",
+            "start": 4.2923,
+            "end": 4.4961
+          },
+          {
+            "text": "khud",
+            "start": 4.4961,
+            "end": 4.7479
+          },
+          {
+            "text": "bhagavan",
+            "start": 4.7479,
+            "end": 5.2315
+          },
+          {
+            "text": "krishn",
+            "start": 5.2315,
+            "end": 5.6112
+          },
+          {
+            "text": "ne",
+            "start": 5.6112,
+            "end": 5.795
+          },
+          {
+            "text": "gita",
+            "start": 5.795,
+            "end": 6.1347
+          },
+          {
+            "text": "mein",
+            "start": 6.1347,
+            "end": 6.3385
+          },
+          {
+            "text": "kaha,",
+            "start": 6.3385,
+            "end": 6.6982
+          },
+          {
+            "text": "sarpon",
+            "start": 6.6982,
+            "end": 7.0779
+          },
+          {
+            "text": "mein",
+            "start": 7.0779,
+            "end": 7.2817
+          },
+          {
+            "text": "main",
+            "start": 7.2817,
+            "end": 7.4576
+          },
+          {
+            "text": "vasuki",
+            "start": 7.4576,
+            "end": 7.9252
+          },
+          {
+            "text": "hun.",
+            "start": 7.9252,
+            "end": 8.129
+          }
+        ],
+        "lines": [
+          {
+            "characterId": null,
+            "audio": "audio/voice/scene-004.wav",
+            "start": 24.414,
+            "duration": 8.129,
+            "words": [
+              {
+                "text": "वो",
+                "start": 0.0,
+                "end": 0.1559
+              },
+              {
+                "text": "राजा",
+                "start": 0.1559,
+                "end": 0.4956
+              },
+              {
+                "text": "जिसने",
+                "start": 0.4956,
+                "end": 0.8832
+              },
+              {
+                "text": "असहनीय",
+                "start": 0.8832,
+                "end": 1.4787
+              },
+              {
+                "text": "दर्द",
+                "start": 1.4787,
+                "end": 1.7305
+              },
+              {
+                "text": "में",
+                "start": 1.7305,
+                "end": 1.9343
+              },
+              {
+                "text": "भी",
+                "start": 1.9343,
+                "end": 2.1382
+              },
+              {
+                "text": "मुंह",
+                "start": 2.1382,
+                "end": 2.3899
+              },
+              {
+                "text": "नहीं",
+                "start": 2.3899,
+                "end": 2.7217
+              },
+              {
+                "text": "खोला।",
+                "start": 2.7217,
+                "end": 3.1093
+              },
+              {
+                "text": "वो",
+                "start": 3.1093,
+                "end": 3.2652
+              },
+              {
+                "text": "भक्त",
+                "start": 3.2652,
+                "end": 3.5649
+              },
+              {
+                "text": "जिसके",
+                "start": 3.5649,
+                "end": 3.9526
+              },
+              {
+                "text": "बारे",
+                "start": 3.9526,
+                "end": 4.2923
+              },
+              {
+                "text": "में",
+                "start": 4.2923,
+                "end": 4.4961
+              },
+              {
+                "text": "खुद",
+                "start": 4.4961,
+                "end": 4.7479
+              },
+              {
+                "text": "भगवान",
+                "start": 4.7479,
+                "end": 5.2315
+              },
+              {
+                "text": "कृष्ण",
+                "start": 5.2315,
+                "end": 5.6112
+              },
+              {
+                "text": "ने",
+                "start": 5.6112,
+                "end": 5.795
+              },
+              {
+                "text": "गीता",
+                "start": 5.795,
+                "end": 6.1347
+              },
+              {
+                "text": "में",
+                "start": 6.1347,
+                "end": 6.3385
+              },
+              {
+                "text": "कहा,",
+                "start": 6.3385,
+                "end": 6.6982
+              },
+              {
+                "text": "सर्पों",
+                "start": 6.6982,
+                "end": 7.0779
+              },
+              {
+                "text": "में",
+                "start": 7.0779,
+                "end": 7.2817
+              },
+              {
+                "text": "मैं",
+                "start": 7.2817,
+                "end": 7.4576
+              },
+              {
+                "text": "वासुकी",
+                "start": 7.4576,
+                "end": 7.9252
+              },
+              {
+                "text": "हूं।",
+                "start": 7.9252,
+                "end": 8.129
+              }
+            ],
+            "mouthCues": [
+              {
+                "start": 0.0,
+                "end": 0.07,
+                "value": "B"
+              },
+              {
+                "start": 0.07,
+                "end": 0.2,
+                "value": "C"
+              },
+              {
+                "start": 0.2,
+                "end": 0.41,
+                "value": "E"
+              },
+              {
+                "start": 0.41,
+                "end": 0.48,
+                "value": "C"
+              },
+              {
+                "start": 0.48,
+                "end": 0.59,
+                "value": "A"
+              },
+              {
+                "start": 0.59,
+                "end": 1.12,
+                "value": "B"
+              },
+              {
+                "start": 1.12,
+                "end": 1.47,
+                "value": "C"
+              },
+              {
+                "start": 1.47,
+                "end": 1.54,
+                "value": "B"
+              },
+              {
+                "start": 1.54,
+                "end": 1.61,
+                "value": "C"
+              },
+              {
+                "start": 1.61,
+                "end": 1.75,
+                "value": "F"
+              },
+              {
+                "start": 1.75,
+                "end": 1.83,
+                "value": "A"
+              },
+              {
+                "start": 1.83,
+                "end": 1.92,
+                "value": "B"
+              },
+              {
+                "start": 1.92,
+                "end": 2.06,
+                "value": "C"
+              },
+              {
+                "start": 2.06,
+                "end": 2.14,
+                "value": "A"
+              },
+              {
+                "start": 2.14,
+                "end": 2.52,
+                "value": "B"
+              },
+              {
+                "start": 2.52,
+                "end": 2.6,
+                "value": "A"
+              },
+              {
+                "start": 2.6,
+                "end": 2.69,
+                "value": "B"
+              },
+              {
+                "start": 2.69,
+                "end": 2.83,
+                "value": "C"
+              },
+              {
+                "start": 2.83,
+                "end": 2.97,
+                "value": "H"
+              },
+              {
+                "start": 2.97,
+                "end": 3.04,
+                "value": "C"
+              },
+              {
+                "start": 3.04,
+                "end": 3.39,
+                "value": "B"
+              },
+              {
+                "start": 3.39,
+                "end": 3.6,
+                "value": "F"
+              },
+              {
+                "start": 3.6,
+                "end": 3.81,
+                "value": "B"
+              },
+              {
+                "start": 3.81,
+                "end": 4.09,
+                "value": "C"
+              },
+              {
+                "start": 4.09,
+                "end": 4.58,
+                "value": "B"
+              },
+              {
+                "start": 4.58,
+                "end": 4.71,
+                "value": "A"
+              },
+              {
+                "start": 4.71,
+                "end": 4.82,
+                "value": "B"
+              },
+              {
+                "start": 4.82,
+                "end": 4.96,
+                "value": "C"
+              },
+              {
+                "start": 4.96,
+                "end": 5.03,
+                "value": "E"
+              },
+              {
+                "start": 5.03,
+                "end": 5.24,
+                "value": "C"
+              },
+              {
+                "start": 5.24,
+                "end": 6.01,
+                "value": "B"
+              },
+              {
+                "start": 6.01,
+                "end": 6.15,
+                "value": "C"
+              },
+              {
+                "start": 6.15,
+                "end": 6.99,
+                "value": "B"
+              },
+              {
+                "start": 6.99,
+                "end": 7.06,
+                "value": "C"
+              },
+              {
+                "start": 7.06,
+                "end": 7.13,
+                "value": "B"
+              },
+              {
+                "start": 7.13,
+                "end": 7.2,
+                "value": "G"
+              },
+              {
+                "start": 7.2,
+                "end": 7.41,
+                "value": "B"
+              },
+              {
+                "start": 7.41,
+                "end": 7.69,
+                "value": "D"
+              },
+              {
+                "start": 7.69,
+                "end": 7.83,
+                "value": "B"
+              },
+              {
+                "start": 7.83,
+                "end": 7.9,
+                "value": "D"
+              },
+              {
+                "start": 7.9,
+                "end": 8.11,
+                "value": "B"
+              },
+              {
+                "start": 8.11,
+                "end": 8.12,
+                "value": "X"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

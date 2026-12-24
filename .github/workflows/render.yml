@@ -1,0 +1,241 @@
+name: Render Remotion Video
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "video/**"
+      - "projects/videos/**"
+      - "projects/anime/*/remotion/**"
+      - "remotion.config.*"
+      - "src/**"
+  workflow_dispatch:
+    inputs:
+      project_dir:
+        description: "Folder containing package.json (e.g. projects/videos/demo or templates/remotion-scenes)"
+        required: false
+        default: ""
+        type: string
+      entry_point:
+        description: "Remotion entry file relative to project_dir"
+        required: false
+        default: "src/index.ts"
+        type: string
+      composition:
+        description: "Composition ID to render (leave blank to auto-pick the first composition)"
+        required: false
+        default: ""
+        type: string
+      output_file:
+        description: "Output MP4 path relative to project_dir"
+        required: false
+        default: "out/video.mp4"
+        type: string
+      codec:
+        description: "Video codec"
+        required: false
+        default: "h264"
+        type: choice
+        options:
+          - h264
+          - h265
+          - vp8
+          - vp9
+      gl_renderer:
+        description: "OpenGL renderer for headless Linux"
+        required: false
+        default: "swangle"
+        type: choice
+        options:
+          - swangle
+          - swiftshader
+          - angle-egl
+      props:
+        description: "Optional JSON input props (e.g. '{\"title\":\"Hello\"}')"
+        required: false
+        default: ""
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: remotion-render-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  render:
+    name: Cloud Render MP4
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Detect Remotion project directory
+        id: detect
+        shell: bash
+        env:
+          INPUT_PROJECT_DIR: ${{ github.event.inputs.project_dir }}
+        run: |
+          set -euo pipefail
+
+          PROJECT_DIR=""
+          if [[ -n "$INPUT_PROJECT_DIR" ]]; then
+            if [[ -f "$INPUT_PROJECT_DIR/package.json" ]]; then
+              PROJECT_DIR="$INPUT_PROJECT_DIR"
+            else
+              echo "::error::Specified project_dir '$INPUT_PROJECT_DIR' has no package.json"
+              exit 1
+            fi
+          elif [[ "${{ github.event_name }}" == "push" ]]; then
+            CHANGED=$(git diff --name-only HEAD~1 HEAD 2>/dev/null || true)
+            for f in $CHANGED; do
+              d=$(dirname "$f")
+              while [[ "$d" != "." && "$d" != "/" ]]; do
+                if [[ -f "$d/package.json" ]] && grep -q '"remotion"' "$d/package.json"; then
+                  PROJECT_DIR="$d"
+                  break 2
+                fi
+                d=$(dirname "$d")
+              done
+            done
+          fi
+
+          if [[ -z "$PROJECT_DIR" ]]; then
+            for candidate in "video" "projects/videos" "."; do
+              if [[ -f "$candidate/package.json" ]] && grep -q '"remotion"' "$candidate/package.json"; then
+                PROJECT_DIR="$candidate"
+                break
+              fi
+            done
+          fi
+
+          if [[ -z "$PROJECT_DIR" ]]; then
+            FIRST_MATCH=$(find projects/videos projects/anime -maxdepth 4 -name package.json -exec grep -l '"remotion"' {} + 2>/dev/null | head -n 1 || true)
+            if [[ -n "$FIRST_MATCH" ]]; then
+              PROJECT_DIR=$(dirname "$FIRST_MATCH")
+            fi
+          fi
+
+          if [[ -z "$PROJECT_DIR" ]]; then
+            echo "found=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::No Remotion project with package.json found yet. Push a project under projects/videos/<name>/ or pass project_dir manually (e.g. templates/remotion-scenes)."
+            exit 0
+          fi
+
+          echo "found=true" >> "$GITHUB_OUTPUT"
+          echo "project_dir=$PROJECT_DIR" >> "$GITHUB_OUTPUT"
+          echo "Detected Remotion project: $PROJECT_DIR"
+
+      - name: Setup Node.js
+        if: steps.detect.outputs.found == 'true'
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Cache npm and Remotion browser
+        if: steps.detect.outputs.found == 'true'
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.npm
+            ~/.cache/remotion
+            ${{ steps.detect.outputs.project_dir }}/node_modules/.remotion
+          key: remotion-${{ runner.os }}-${{ hashFiles(format('{0}/package-lock.json', steps.detect.outputs.project_dir), format('{0}/package.json', steps.detect.outputs.project_dir)) }}
+          restore-keys: |
+            remotion-${{ runner.os }}-
+
+      - name: Install system libs for headless Chrome
+        if: steps.detect.outputs.found == 'true'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends \
+            libnss3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 \
+            libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 \
+            libxrandr2 libgbm1 libasound2t64 ffmpeg || \
+          sudo apt-get install -y -qq --no-install-recommends \
+            libnss3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 \
+            libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 \
+            libxrandr2 libgbm1 libasound2 ffmpeg
+
+      - name: Install dependencies
+        if: steps.detect.outputs.found == 'true'
+        working-directory: ${{ steps.detect.outputs.project_dir }}
+        run: |
+          if [[ -f pnpm-lock.yaml ]]; then
+            corepack enable && pnpm install --frozen-lockfile
+          elif [[ -f package-lock.json ]]; then
+            npm ci
+          else
+            npm install --no-audit --no-fund
+          fi
+
+      - name: Ensure Remotion headless browser
+        if: steps.detect.outputs.found == 'true'
+        working-directory: ${{ steps.detect.outputs.project_dir }}
+        run: npx remotion browser ensure
+
+      - name: Render MP4 video
+        if: steps.detect.outputs.found == 'true'
+        id: render_video
+        working-directory: ${{ steps.detect.outputs.project_dir }}
+        env:
+          ENTRY_POINT: ${{ github.event.inputs.entry_point || 'src/index.ts' }}
+          COMPOSITION_ID: ${{ github.event.inputs.composition }}
+          OUTPUT_FILE: ${{ github.event.inputs.output_file || 'out/video.mp4' }}
+          CODEC: ${{ github.event.inputs.codec || 'h264' }}
+          GL_RENDERER: ${{ github.event.inputs.gl_renderer || 'swangle' }}
+          INPUT_PROPS: ${{ github.event.inputs.props }}
+        run: |
+          set -euo pipefail
+          mkdir -p "$(dirname "$OUTPUT_FILE")"
+
+          COMP="$COMPOSITION_ID"
+          if [[ -z "$COMP" ]]; then
+            echo "Listing available compositions from $ENTRY_POINT..."
+            COMP_LIST=$(npx remotion compositions "$ENTRY_POINT" --gl="$GL_RENDERER" --quiet 2>/dev/null || npx remotion compositions "$ENTRY_POINT" --gl="$GL_RENDERER")
+            echo "$COMP_LIST"
+            COMP=$(echo "$COMP_LIST" | awk '/^[A-Za-z0-9_-]+[[:space:]]+[0-9]+/ {print $1; exit}')
+            if [[ -z "$COMP" ]]; then
+              echo "::error::Could not auto-detect a composition ID. Re-run with the 'composition' input."
+              exit 1
+            fi
+          fi
+
+          echo "Rendering composition '$COMP' -> '$OUTPUT_FILE' (codec=$CODEC, gl=$GL_RENDERER)"
+          ARGS=("$ENTRY_POINT" "$COMP" "$OUTPUT_FILE" "--codec=$CODEC" "--gl=$GL_RENDERER" "--overwrite")
+          if [[ -n "$INPUT_PROPS" ]]; then
+            ARGS+=("--props=$INPUT_PROPS")
+          fi
+          npx remotion render "${ARGS[@]}"
+
+          SIZE=$(du -h "$OUTPUT_FILE" | cut -f1)
+          echo "composition=$COMP" >> "$GITHUB_OUTPUT"
+          echo "output_path=${{ steps.detect.outputs.project_dir }}/$OUTPUT_FILE" >> "$GITHUB_OUTPUT"
+          echo "size=$SIZE" >> "$GITHUB_OUTPUT"
+
+      - name: Upload rendered MP4 artifact
+        if: steps.detect.outputs.found == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: remotion-video-${{ github.run_number }}
+          path: ${{ steps.render_video.outputs.output_path }}
+          retention-days: 30
+          if-no-files-found: error
+
+      - name: Write job summary
+        if: steps.detect.outputs.found == 'true'
+        run: |
+          {
+            echo "## 🎬 Remotion Cloud Render Complete"
+            echo ""
+            echo "- **Project:** \`${{ steps.detect.outputs.project_dir }}\`"
+            echo "- **Composition:** \`${{ steps.render_video.outputs.composition }}\`"
+            echo "- **Output:** \`${{ steps.render_video.outputs.output_path }}\` (${{ steps.render_video.outputs.size }})"
+            echo "- **Download:** Open **Artifacts** below on your phone or desktop to save the MP4."
+          } >> "$GITHUB_STEP_SUMMARY"

@@ -1,0 +1,545 @@
+{
+  "title": "Vasuki the Serpent King",
+  "topic": "Vasuki the Serpent King",
+  "language": "hi",
+  "genre": "documentary",
+  "visualStyle": null,
+  "format": "reel",
+  "aspectRatio": "9:16",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "voice": "indicf5_aarav",
+  "secondaryVoice": null,
+  "speed": 0.94,
+  "tailPaddingSeconds": 1.2,
+  "sentencePauseSeconds": 0.25,
+  "ambience": null,
+  "captions": {
+    "enabled": true,
+    "wordsPerCue": 5,
+    "bottom": 0.28,
+    "fontSize": 55,
+    "uppercase": false,
+    "highlight": true,
+    "position": "bottom",
+    "outline": 0,
+    "panel": true,
+    "maxWidth": 0.88,
+    "rise": 14,
+    "hinglish": true
+  },
+  "theme": {
+    "key": "emerald_forest",
+    "name": "Emerald Forest",
+    "accent": "#10b981",
+    "text": "#ecfdf5",
+    "muted": "#a7f3d0",
+    "panel": "rgba(6, 44, 30, 0.75)",
+    "headlineFont": "Georgia, 'Times New Roman', serif",
+    "bodyFont": "'Segoe UI', system-ui, -apple-system, sans-serif",
+    "bg_color": "#02120b"
+  },
+  "characters": {},
+  "scenes": [
+    {
+      "id": "scene-001",
+      "beat": "establish",
+      "headline": "",
+      "subtext": "",
+      "bullets": [],
+      "headlinePosition": "center",
+      "shots": [
+        {
+          "visual": {
+            "type": "forest",
+            "fog": 0.4,
+            "moonlight": 0.6
+          },
+          "weight": 2,
+          "effects": {
+            "vignette": 0.7,
+            "grain": 0.25,
+            "dust": 0.2,
+            "zoom": 0.02,
+            "drift": "in"
+          },
+          "transition": {
+            "type": "cut"
+          }
+        },
+        {
+          "visual": {
+            "type": "house",
+            "fog": 0.3,
+            "lit": true,
+            "moonlight": 0.5
+          },
+          "weight": 1,
+          "effects": {
+            "vignette": 0.7,
+            "grain": 0.25,
+            "dust": 0.2,
+            "zoom": 0.02,
+            "drift": "in"
+          },
+          "transition": {
+            "type": "crossfade",
+            "seconds": 1.4
+          }
+        }
+      ],
+      "ambience": null,
+      "soundCues": [],
+      "background": {
+        "type": "color",
+        "color": "#02120b"
+      },
+      "cast": [],
+      "acting": {
+        "emotion": "calm",
+        "intensity": 0.22,
+        "head": "left",
+        "eyes": "left",
+        "gesture": "none"
+      },
+      "padBefore": 0.0,
+      "padAfter": 0.04,
+      "holdSeconds": 3.0,
+      "lines": [
+        {
+          "character": null,
+          "text": "कल्पना कीजिए, एक ऐसा प्राणी जिसकी सांस में जहर है, जिसका स्पर्श मृत्यु है, जिसकी आंखों में समूचा ब्रह्मांड समाया है। और फिर कल्पना कीजिए कि उस प्राणी को खुद महादेव ने अपने गले में धारण किया।"
+        }
+      ],
+      "visualPrompt": "Cosmic macro close-up of the serpent king Vasuki, immense dark-scaled cobra with glowing venomous fangs and a vast galaxy swirling inside his slit-pupil eyes, coiled around the blue throat of Lord Shiva Mahadev, who sits in meditation with trident, crescent moon, matted jata hair and ash-smeared skin, stormy Himalayan twilight chiaroscuro, sacred embers drifting.",
+      "visualKeywords": "Cosmic macro close-up of the serpent king Vasuki, immense dark-scaled cobra with glowing venomous fangs and a vast galaxy swirling inside his slit-pupil eyes, coiled around the blue throat of Lord Shiva Mahadev, who sits in meditation with trident, crescent moon, matted jata hair and ash-smeared skin, stormy Himalayan twilight chiaroscuro, sacred embers drifting."
+    },
+    {
+      "id": "scene-002",
+      "beat": "dread",
+      "headline": "",
+      "subtext": "",
+      "bullets": [],
+      "headlinePosition": "center",
+      "shots": [
+        {
+          "visual": {
+            "type": "corridor",
+            "flicker": 0.3,
+            "depth": 0.5
+          },
+          "weight": 2,
+          "effects": {
+            "vignette": 0.75,
+            "grain": 0.3,
+            "dust": 0.25,
+            "zoom": 0.025,
+            "drift": "in"
+          },
+          "transition": {
+            "type": "cut"
+          }
+        },
+        {
+          "visual": {
+            "type": "candle",
+            "glow": 0.85
+          },
+          "weight": 1,
+          "effects": {
+            "vignette": 0.75,
+            "grain": 0.3,
+            "dust": 0.25,
+            "zoom": 0.025,
+            "drift": "in"
+          },
+          "transition": {
+            "type": "crossfade",
+            "seconds": 1.4
+          }
+        }
+      ],
+      "ambience": null,
+      "soundCues": [],
+      "background": {
+        "type": "color",
+        "color": "#02120b"
+      },
+      "cast": [],
+      "acting": {
+        "emotion": "calm",
+        "intensity": 0.41,
+        "head": "center",
+        "eyes": "center",
+        "gesture": "none"
+      },
+      "padBefore": 0.0,
+      "padAfter": 0.04,
+      "holdSeconds": 3.0,
+      "lines": [
+        {
+          "character": null,
+          "text": "क्यों? क्योंकि वो कोई साधारण सर्प नहीं था। वो था वासुकी, नागों का राजा।"
+        }
+      ],
+      "visualPrompt": "Majestic Vasuki, king of the Nagas, rearing tall with a jeweled golden crown and ornate gem-encrusted hood, iridescent black-green scales gleaming, wise piercing eyes, coiled regally upon a mossy rock altar in a misty sacred grove, shafts of golden dawn light through ancient banyan roots, low-angle heroic composition, cinematic documentary realism.",
+      "visualKeywords": "Majestic Vasuki, king of the Nagas, rearing tall with a jeweled golden crown and ornate gem-encrusted hood, iridescent black-green scales gleaming, wise piercing eyes, coiled regally upon a mossy rock altar in a misty sacred grove, shafts of golden dawn light through ancient banyan roots, low-angle heroic composition, cinematic documentary realism."
+    },
+    {
+      "id": "scene-003",
+      "beat": "reveal",
+      "headline": "",
+      "subtext": "",
+      "bullets": [],
+      "headlinePosition": "center",
+      "shots": [
+        {
+          "visual": {
+            "type": "figure",
+            "distance": 0.3,
+            "fog": 0.3,
+            "glow": 0.7
+          },
+          "weight": 2,
+          "effects": {
+            "vignette": 0.8,
+            "grain": 0.35,
+            "dust": 0.25,
+            "shake": 0.15,
+            "zoom": 0.04,
+            "drift": "in"
+          },
+          "transition": {
+            "type": "cut"
+          }
+        },
+        {
+          "visual": {
+            "type": "candle",
+            "glow": 1.0
+          },
+          "weight": 1,
+          "effects": {
+            "vignette": 0.8,
+            "grain": 0.35,
+            "dust": 0.25,
+            "shake": 0.15,
+            "zoom": 0.04,
+            "drift": "in"
+          },
+          "transition": {
+            "type": "crossfade",
+            "seconds": 1.4
+          }
+        },
+        {
+          "visual": {
+            "type": "figure",
+            "distance": 0.3,
+            "fog": 0.3,
+            "glow": 0.7
+          },
+          "weight": 1,
+          "effects": {
+            "vignette": 0.8,
+            "grain": 0.35,
+            "dust": 0.25,
+            "shake": 0.35,
+            "zoom": 0.04,
+            "drift": "in"
+          },
+          "transition": {
+            "type": "crossfade",
+            "seconds": 1.4
+          }
+        }
+      ],
+      "ambience": null,
+      "soundCues": [],
+      "background": {
+        "type": "color",
+        "color": "#02120b"
+      },
+      "cast": [],
+      "acting": {
+        "emotion": "calm",
+        "intensity": 0.87,
+        "head": "right",
+        "eyes": "right",
+        "gesture": "explain"
+      },
+      "padBefore": 0.0,
+      "padAfter": 0.04,
+      "holdSeconds": 3.0,
+      "lines": [
+        {
+          "character": null,
+          "text": "वो सर्प जिसने एक बार अपना पूरा शरीर रस्सी की तरह दे दिया, ताकि देवता और असुर मिलकर सृष्टि को बचा सके।"
+        }
+      ],
+      "visualPrompt": "Epic Samudra Manthan scene: the colossal serpent Vasuki stretched as a churning rope around Mount Mandara, Devas in golden armor and Asuras in dark bronze pulling both ends, Lord Vishnu as giant turtle Kurma supporting the mountain, turbulent cosmic ocean, blazing sacred fire glow, stormy divine chiaroscuro, wide cinematic mythological composition.",
+      "visualKeywords": "Epic Samudra Manthan scene: the colossal serpent Vasuki stretched as a churning rope around Mount Mandara, Devas in golden armor and Asuras in dark bronze pulling both ends, Lord Vishnu as giant turtle Kurma supporting the mountain, turbulent cosmic ocean, blazing sacred fire glow, stormy divine chiaroscuro, wide cinematic mythological composition."
+    },
+    {
+      "id": "scene-004",
+      "beat": "react",
+      "headline": "",
+      "subtext": "",
+      "bullets": [],
+      "headlinePosition": "center",
+      "shots": [
+        {
+          "visual": {
+            "type": "fog",
+            "density": 0.4,
+            "glow": 0.6
+          },
+          "weight": 2,
+          "effects": {
+            "vignette": 0.7,
+            "grain": 0.25,
+            "dust": 0.2,
+            "zoom": 0.02,
+            "drift": "out"
+          },
+          "transition": {
+            "type": "cut"
+          }
+        },
+        {
+          "visual": {
+            "type": "house",
+            "fog": 0.3,
+            "lit": true
+          },
+          "weight": 1,
+          "effects": {
+            "vignette": 0.7,
+            "grain": 0.25,
+            "dust": 0.2,
+            "zoom": 0.02,
+            "drift": "out"
+          },
+          "transition": {
+            "type": "crossfade",
+            "seconds": 1.4
+          }
+        }
+      ],
+      "ambience": null,
+      "soundCues": [],
+      "background": {
+        "type": "color",
+        "color": "#02120b"
+      },
+      "cast": [],
+      "acting": {
+        "emotion": "calm",
+        "intensity": 0.5,
+        "head": "left",
+        "eyes": "left",
+        "gesture": "none"
+      },
+      "padBefore": 0.0,
+      "padAfter": 0.04,
+      "holdSeconds": 3.0,
+      "lines": [
+        {
+          "character": null,
+          "text": "वो राजा जिसने असहनीय दर्द में भी मुंह नहीं खोला। वो भक्त जिसके बारे में खुद भगवान कृष्ण ने गीता में कहा, सर्पों में मैं वासुकी हूं।"
+        }
+      ],
+      "visualPrompt": "Vasuki in silent agony, jaw clenched shut, eyes streaming tears, body taut as the churning rope during Samudra Manthan, scales strained and glistening, Mount Mandara grinding in storm-lit cosmic ocean, gods and demons straining at both ends, dramatic fire-and-lightning chiaroscuro, intimate close-up on the serpent king's noble suffering face, cinematic documentary realism.",
+      "visualKeywords": "Vasuki in silent agony, jaw clenched shut, eyes streaming tears, body taut as the churning rope during Samudra Manthan, scales strained and glistening, Mount Mandara grinding in storm-lit cosmic ocean, gods and demons straining at both ends, dramatic fire-and-lightning chiaroscuro, intimate close-up on the serpent king's noble suffering face, cinematic documentary realism."
+    }
+  ],
+  "audioModel": "indicf5",
+  "visualMode": "image",
+  "blueprint": {
+    "minutes": 0.87,
+    "seconds": 52.2,
+    "sceneCount": 4,
+    "totalWords": 100,
+    "wordsPerScene": 25,
+    "wpm": 115,
+    "movements": [
+      {
+        "key": "hook",
+        "weight": 0.05,
+        "scenes": [
+          1
+        ],
+        "sceneCount": 1,
+        "words": 25,
+        "range": [
+          1,
+          1
+        ]
+      },
+      {
+        "key": "inciting",
+        "weight": 0.12,
+        "scenes": [
+          2
+        ],
+        "sceneCount": 1,
+        "words": 25,
+        "range": [
+          2,
+          2
+        ]
+      },
+      {
+        "key": "climax",
+        "weight": 0.16,
+        "scenes": [
+          3
+        ],
+        "sceneCount": 1,
+        "words": 25,
+        "range": [
+          3,
+          3
+        ]
+      },
+      {
+        "key": "resolution",
+        "weight": 0.14,
+        "scenes": [
+          4
+        ],
+        "sceneCount": 1,
+        "words": 25,
+        "range": [
+          4,
+          4
+        ]
+      }
+    ]
+  },
+  "research": {
+    "seed": "Vasuki the Serpent King",
+    "genre": "documentary",
+    "keywords": {
+      "seed": "Vasuki the Serpent King",
+      "youtube_trending": [
+        "vasuki the serpent king",
+        "vasuki the serpent king full movie in hindi",
+        "vasuki the king of naglok",
+        "vasuki the cute vlogger",
+        "the serpent queen",
+        "the serpent trailer",
+        "the serpent king starving little mate",
+        "the serpent",
+        "the serpent queen explained in hindi",
+        "the serpent and the rope"
+      ],
+      "google_search": [
+        "vasuki the serpent king",
+        "vasuki the serpent king movie",
+        "vasuki snake king",
+        "who is vasuki snake",
+        "what kind of snake is vasuki",
+        "what type of snake is vasuki",
+        "story of vasuki snake",
+        "vasuki snake male or female"
+      ],
+      "questions_and_curiosity": [],
+      "long_tail_keywords": [
+        "vasuki snake king",
+        "vasuki the cute vlogger",
+        "the serpent lord's substitute bride",
+        "the serpent and the wings of night",
+        "the serpent trailer",
+        "the serpent king starving little mate",
+        "vasuki the serpent king movie",
+        "story of vasuki snake",
+        "the serpent and the rope by raja rao",
+        "vasuki the king of naglok",
+        "vasuki the serpent king full movie in hindi",
+        "what type of snake is vasuki"
+      ]
+    },
+    "ai_synthesis": {
+      "concepts": [
+        {
+          "title": "वासुकि: जिसके ज़हर से बना समुद्रमंथन",
+          "hook": "अगर वासुकि नाग ने अपना ज़हर न पीया होता, तो क्या अमृत कभी निकल पाता?",
+          "core_angle": "The psychological twist: Vasuki is remembered as the rope for churning the ocean, but his role as the poison-bearer is the real sacrifice that saved the gods.",
+          "recommended_topic_arg": "Vasuki the serpent king as the poison-bearer in Samudra Manthan, his sacrifice and why he is the unsung hero of the churning of the ocean",
+          "target_emotion": "wonder"
+        },
+        {
+          "title": "वासुकि नाग: शिव के गले का रहस्य",
+          "hook": "भगवान शिव के गले में वासुकि नाग क्यों लिपटा रहता है? सच जानकर रह जाएंगे!",
+          "core_angle": "The psychological twist: Vasuki around Shiva's neck is not just an ornament—it is a symbol of controlled venom and the balance between life and death.",
+          "recommended_topic_arg": "Why Vasuki the serpent king is depicted around Lord Shiva's neck, the symbolism of the snake and the hidden meaning of controlled poison",
+          "target_emotion": "curiosity"
+        },
+        {
+          "title": "वासुकि का वो रूप जो कोई नहीं जानता",
+          "hook": "वासुकि सिर्फ एक नाग नहीं, बल्कि एक व्लॉगर भी है? जानिए कैसे!",
+          "core_angle": "The psychological twist: Vasuki has a playful, modern avatar as a cute vlogger, which makes ancient mythology relatable and surprising for young audiences.",
+          "recommended_topic_arg": "Vasuki the serpent king as a cute vlogger: how mythology meets modern internet culture, the playful side of the snake king",
+          "target_emotion": "excitement"
+        },
+        {
+          "title": "वासुकि की मौत का अनसुना सच",
+          "hook": "वासुकि नाग की मौत कैसे हुई? जानिए उस राजा का अंत जिसने देवताओं को बचाया!",
+          "core_angle": "The psychological twist: The serpent king's death is rarely told—his end is a tragic story of sacrifice and betrayal that most mythological tales skip.",
+          "recommended_topic_arg": "The death of Vasuki the serpent king: the untold story of his end, the curse and the sacrifice that led to his downfall",
+          "target_emotion": "dread"
+        },
+        {
+          "title": "वासुकि: नागलोक का असली राजा कौन?",
+          "hook": "क्या वासुकि नागलोक का सबसे शक्तिशाली राजा था? जानिए उसके सिंहासन का रहस्य!",
+          "core_angle": "The psychological twist: Vasuki's throne is contested—other serpents like Takshaka and Shesha challenge his rule, revealing a hidden power struggle in the serpent world.",
+          "recommended_topic_arg": "Vasuki the serpent king vs other nagas: the power struggle in Naglok, who is the real king of serpents and the rivalry with Takshaka and Shesha",
+          "target_emotion": "shock"
+        }
+      ],
+      "seo_tags": [
+        "vasuki the serpent king",
+        "vasuki snake king",
+        "who is vasuki snake",
+        "what kind of snake is vasuki",
+        "vasuki nagraj",
+        "samudra manthan vasuki",
+        "shiva vasuki snake",
+        "naglok king vasuki",
+        "vasuki serpent mythology",
+        "vasuki story in hindi"
+      ],
+      "recommended_hashtags": [
+        "#Vasuki",
+        "#SerpentKing",
+        "#HinduMythology",
+        "#Nagraj",
+        "#MythologyInHindi"
+      ]
+    }
+  },
+  "keywords": [
+    "vasuki the serpent king",
+    "vasuki the serpent king full movie in hindi",
+    "vasuki the king of naglok",
+    "vasuki the cute vlogger",
+    "the serpent queen",
+    "the serpent trailer",
+    "the serpent king starving little mate",
+    "the serpent",
+    "the serpent queen explained in hindi",
+    "the serpent and the rope",
+    "vasuki the serpent king movie",
+    "vasuki snake king",
+    "who is vasuki snake",
+    "what kind of snake is vasuki",
+    "what type of snake is vasuki",
+    "story of vasuki snake",
+    "vasuki snake male or female",
+    "the serpent lord's substitute bride",
+    "the serpent and the wings of night",
+    "the serpent and the rope by raja rao"
+  ]
+}
