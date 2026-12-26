@@ -7,6 +7,7 @@ on:
     paths:
       - "video/**"
       - "projects/videos/**"
+      - "!projects/videos/.gitkeep"
       - "projects/anime/*/remotion/**"
       - "remotion.config.*"
       - "src/**"
@@ -94,7 +95,11 @@ jobs:
             fi
           elif [[ "${{ github.event_name }}" == "push" ]]; then
             CHANGED=$(git diff --name-only HEAD~1 HEAD 2>/dev/null || true)
-            for f in $CHANGED; do
+            while IFS= read -r f; do
+              [[ -z "$f" ]] && continue
+              case "$f" in
+                .agents/*|templates/*|workflows/*|.github/*) continue ;;
+              esac
               d=$(dirname "$f")
               while [[ "$d" != "." && "$d" != "/" ]]; do
                 if [[ -f "$d/package.json" ]] && grep -q '"remotion"' "$d/package.json"; then
@@ -103,7 +108,7 @@ jobs:
                 fi
                 d=$(dirname "$d")
               done
-            done
+            done <<< "$CHANGED"
           fi
 
           if [[ -z "$PROJECT_DIR" ]]; then
@@ -200,7 +205,10 @@ jobs:
             echo "Listing available compositions from $ENTRY_POINT..."
             COMP_LIST=$(npx remotion compositions "$ENTRY_POINT" --gl="$GL_RENDERER" --quiet 2>/dev/null || npx remotion compositions "$ENTRY_POINT" --gl="$GL_RENDERER")
             echo "$COMP_LIST"
-            COMP=$(echo "$COMP_LIST" | awk '/^[A-Za-z0-9_-]+[[:space:]]+[0-9]+/ {print $1; exit}')
+            COMP=$(echo "$COMP_LIST" | tr -d '\r' | sed 's/\x1b\[[0-9;]*m//g' | awk '
+              NF == 1 && $1 ~ /^[A-Za-z0-9][A-Za-z0-9_-]*$/ { print $1; exit }
+              /^[[:space:]]*[A-Za-z0-9][A-Za-z0-9_-]*[[:space:]]+[0-9]+/ { print $1; exit }
+            ')
             if [[ -z "$COMP" ]]; then
               echo "::error::Could not auto-detect a composition ID. Re-run with the 'composition' input."
               exit 1

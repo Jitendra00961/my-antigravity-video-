@@ -1,6 +1,6 @@
 # 🎬 All-in-One AI Creation Studio
 
-A lean, **100% free**, mobile-friendly AI Creation Studio configured with **241 curated agent skills** (`.agents/skills/`), **slash-command workflows** (`workflows/`), **reusable templates** (`templates/`), and **automated cloud Remotion MP4 rendering** (`.github/workflows/render.yml`).
+A lean, **100% free**, mobile-friendly AI Creation Studio configured with **243 curated agent skills** (`.agents/skills/`), **slash-command workflows** (`workflows/`), **reusable templates** (`templates/`), and **automated cloud Remotion MP4 rendering** (`.github/workflows/render.yml`).
 
 Build anything from a single repository:
 - **Motion Graphics & Code-to-Video** (Remotion + 201+ scenes + cloud MP4 rendering)
@@ -13,5 +13,5 @@ Build anything from a single repository:
 ## Start Here
 
 - **[`STUDIO_GUIDE.md`](STUDIO_GUIDE.md)** — Quick slash-command cheat sheet & step-by-step pipelines
-- **[`CATALOG.md`](CATALOG.md)** — Full searchable index of all 241 imported skills
+- **[`CATALOG.md`](CATALOG.md)** — Full searchable index of all 243 imported skills
 - **[`.github/workflows/render.yml`](.github/workflows/render.yml)** — Automatic cloud MP4 rendering via GitHub Actions

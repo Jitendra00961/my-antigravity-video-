@@ -2,7 +2,7 @@
 
 Your all-in-one, **100% free** AI Creation Studio — built to run smoothly from Android, web, or desktop with **zero local GPU strain**.
 
-All agent skills live in `.agents/skills/` (241 curated skills), slash-command workflows live in `workflows/`, reusable code templates live in `templates/`, and your generated outputs go in `projects/`. See [`CATALOG.md`](CATALOG.md) for the full skill index.
+All agent skills live in `.agents/skills/` (243 curated skills), slash-command workflows live in `workflows/`, reusable code templates live in `templates/`, and your generated outputs go in `projects/`. See [`CATALOG.md`](CATALOG.md) for the full skill index.
 
 ---
 
@@ -111,7 +111,7 @@ Always available for any task in this repo:
 ```text
 .
 ├── .agents/
-│   ├── skills/              # 241 ready-to-use SKILL.md agent skills
+│   ├── skills/              # 243 ready-to-use SKILL.md agent skills
 │   └── catalog.json         # Machine-readable skill index
 ├── .github/
 │   └── workflows/
@@ -134,13 +134,13 @@ Always available for any task in this repo:
 │   ├── websites/
 │   ├── mobile/
 │   └── games/
-├── CATALOG.md               # Complete searchable list of all 241 skills
+├── CATALOG.md               # Complete searchable list of all 243 skills
 └── STUDIO_GUIDE.md          # You are here
 ```
 
 ---
 
-## Credits (13 Open-Source Upstream Repositories)
+## Credits (13 Open-Source Upstream Repositories + Additional Skills)
 
 1. [`obra/superpowers`](https://github.com/obra/superpowers)
 2. [`addyosmani/agent-skills`](https://github.com/addyosmani/agent-skills)
@@ -155,3 +155,5 @@ Always available for any task in this repo:
 11. [`vivek09-bit/ai-video-gen`](https://github.com/vivek09-bit/ai-video-gen) (tube2dscript source & scripts; heavy media omitted)
 12. [`krishnakanthb13/antigravity_global_skills`](https://github.com/krishnakanthb13/antigravity_global_skills) (all 23 skills including `ui_ux_pro_max` + 23 slash workflows)
 13. [`gamedev-skills/awesome-gamedev-agent-skills`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) (router + all 82 game dev skills)
+14. [`lemomo-ai/lemo-opuscar`](https://github.com/lemomo-ai/lemo-opuscar) (`lemo-opuscar` code-to-film skill)
+15. [`deenukhan/deenu-anime-story`](https://github.com/deenukhan/deenu-anime-story) (`deenu-anime-story` anime story skill)
