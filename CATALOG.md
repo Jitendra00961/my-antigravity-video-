@@ -1,6 +1,6 @@
 # AI Creation Studio — Skill Catalog
 
-Total curated skills in `.agents/skills/`: **242**
+Total curated skills in `.agents/skills/`: **243**
 
 See [`STUDIO_GUIDE.md`](STUDIO_GUIDE.md) for slash-command cheat sheets and workflows.
 
@@ -128,11 +128,12 @@ See [`STUDIO_GUIDE.md`](STUDIO_GUIDE.md) for slash-command cheat sheets and work
 | [`site-motion-excellence-director`](.agents/skills/site-motion-excellence-director/SKILL.md) | `frankxai/awesome-motion-design-agent-skills` | Use when planning, auditing, specifying, implementing, or improving premium website/app motion across FrankX, Arcanea, Starlight, or Vercel/Next.js... |
 | [`web-motion-auditor`](.agents/skills/web-motion-auditor/SKILL.md) | `frankxai/awesome-motion-design-agent-skills` | Use when reviewing web animations, UI transitions, scroll effects, hover states, loading states, GIF/video captures, reduced-motion support, animat... |
 
-## 3. Anime Series & Free Video Pipeline (22)
+## 3. Anime Series & Free Video Pipeline (23)
 
 | Skill | Source Repo | Description |
 | :--- | :--- | :--- |
 | [`agnes-video-generator`](.agents/skills/agnes-video-generator/SKILL.md) | `lcy362/agnes-video-generator` | Build free multi-shot AI videos, storyboards, TTS narration, and word-level subtitles using the Agnes Video Generator pipeline templates in templat... |
+| [`deenu-anime-story`](.agents/skills/deenu-anime-story/SKILL.md) | `deenukhan/deenu-anime-story` | Turns a one-line story into a fully edited Japanese-style anime short with sound and dialogue, character sheet, storyboard, 480p test, and 1080p film. |
 | [`dramaclaw`](.agents/skills/dramaclaw/SKILL.md) | `dramaclaw/dramaclaw` | Use for explicit DramaClaw/虾导 production work: ingesting a screenplay; checking or resuming a bound pipeline; generating or displaying portraits, i... |
 | [`dramaclaw-hermes-workflows`](.agents/skills/dramaclaw-hermes-workflows/SKILL.md) | `dramaclaw/dramaclaw` | Use in Freezone/虾画 chat when the user selects a Skill or asks to create, plan, analyze, or expand a dynamic canvas workflow for short drama, ads, e... |
 | [`dramaclaw-workflows`](.agents/skills/dramaclaw-workflows/SKILL.md) | `dramaclaw/dramaclaw` | Create, revise, confirm, run, or resume multi-node DramaClaw Freezone canvas workflows. Use for requests involving a workflow, several connected no... |

@@ -1692,5 +1692,12 @@
     "source": "lemomo-ai/lemo-opuscar",
     "desc": "Direct and produce short films made entirely in code across 99 film styles (Impasto Oil, Watercolor, Ukiyo-e, Satellite Briefing, Exploded Teardown, etc.).",
     "path": ".agents/skills/lemo-opuscar/SKILL.md"
+  },
+  {
+    "name": "deenu-anime-story",
+    "category": "3. Anime Series & Free Video Pipeline",
+    "source": "deenukhan/deenu-anime-story",
+    "desc": "Turns a one-line story into a fully edited Japanese-style anime short with sound and dialogue, character sheet, storyboard, 480p test, and 1080p film.",
+    "path": ".agents/skills/deenu-anime-story/SKILL.md"
   }
 ]
